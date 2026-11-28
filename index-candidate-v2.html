@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>if(/\/index\.html$/.test(location.pathname)){location.replace(location.pathname.replace(/index\.html$/,'')+location.search+location.hash)}</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A Grand Rapids digital studio running four independent storefronts under one roof: Clip Pharmacy, Stockpile Media, Merch Lab, and Signal Labs.">
+<meta property="og:type" content="website">
+<meta name="p:domain_verify" content="2432d0444023e37e5f2a5700233fe818"/>
+<meta property="og:title" content="The Agency Universe — Digital Studio & Brand House | Grand Rapids, MI">
+<meta property="og:description" content="A Grand Rapids digital studio running four independent storefronts under one roof: Clip Pharmacy, Stockpile Media, Merch Lab, and Signal Labs.">
+<meta property="og:url" content="https://theagencyuniverse.com/">
+<meta property="og:image" content="https://theagencyuniverse.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>The Agency Universe — Digital Studio &amp; Brand House | Grand Rapids, MI</title>
+<link rel="canonical" href="https://theagencyuniverse.com/">
+<link rel="icon" href="assets/agency-universe-logo-icon.png?v=2">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"The Agency Universe","url":"https://theagencyuniverse.com","logo":"https://theagencyuniverse.com/assets/agency-universe-logo-icon.png","email":"collin@theagencyuniverse.com","telephone":"+1-616-349-8793","address":{"@type":"PostalAddress","addressLocality":"Grand Rapids","addressRegion":"MI","addressCountry":"US"},"sameAs":["https://www.facebook.com/theagencyuniverse/","https://www.youtube.com/@TheAgencyUniverse","https://www.tiktok.com/@theagencyuniverse","https://www.pinterest.com/theagencyuniverse/","https://linktr.ee/theagencyuniverse","https://www.fiverr.com/agencyuniverse","https://payhip.com/AgencyUniverseStore"]}
+</script>
+<style>
+@font-face{font-family:'Inter Tight';src:url('assets/fonts/intertight-var.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  --navy:#050F2C; --navy-deep:#03081A; --navy-2:#081233; --panel:#0A1738; --panel-2:#0D1C44;
+  --gold:#C9A24B; --gold-soft:rgba(201,162,75,.55); --gold-line:rgba(201,162,75,.22); --gold-faint:rgba(201,162,75,.10);
+  --white:#F6F7F9; --dim:#A9B4CC; --faint:#6E7B99;
+  --ease:cubic-bezier(.22,.9,.28,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+html,body{overflow-x:clip}
+body{background:var(--navy-deep);color:var(--white);font-family:'Inter Tight',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:#14100A}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 6vw}
+@media(min-width:1400px){.wrap{padding:0 40px}}
+
+/* ---------- film grain + veil ---------- */
+#grain{position:fixed;inset:-60%;z-index:70;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 9s steps(6) infinite}
+@keyframes grain{0%,100%{transform:translate(0,0)}20%{transform:translate(-2%,2%)}40%{transform:translate(2%,-1%)}60%{transform:translate(-1%,-2%)}80%{transform:translate(1%,2%)}}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;gap:28px;
+  padding:16px 40px;background:linear-gradient(180deg,rgba(3,8,26,.92),rgba(3,8,26,.72) 70%,transparent);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,162,75,.12)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.3em;font-size:12px;text-transform:uppercase;white-space:nowrap}
+.brand img{width:30px;height:30px}
+nav ul{display:flex;gap:30px;list-style:none;margin-left:auto}
+nav ul a{font-size:11px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);transition:color .25s}
+nav ul a:hover{color:var(--gold)}
+.nav-cta{margin-left:6px;font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;background:var(--gold);color:#14100A;padding:12px 20px;transition:transform .25s var(--ease),box-shadow .25s}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(201,162,75,.35)}
+@media(max-width:900px){nav ul{display:none} nav{padding:14px 18px}.nav-cta{margin-left:auto;white-space:nowrap;padding:11px 15px;font-size:10.5px}.brand{letter-spacing:.18em;font-size:11px}}
+
+/* ---------- shared section furniture ---------- */
+section{position:relative}
+.band{background:linear-gradient(180deg,#040B24,var(--navy) 30%,#040B24)}
+.sec{padding:120px 0 100px}
+.xhead{display:flex;align-items:baseline;gap:22px;border-bottom:1px solid var(--gold-line);padding-bottom:20px;margin-bottom:56px;flex-wrap:wrap}
+.xnum{font-size:14px;font-weight:800;letter-spacing:.3em;color:var(--gold)}
+.xtitle{font-size:14px;font-weight:800;letter-spacing:.3em;text-transform:uppercase}
+.xnote{margin-left:auto;font-size:12.5px;color:var(--faint);letter-spacing:.08em;text-align:right}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-block;padding:16px 28px;font-size:12.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.btn-gold{background:var(--gold);color:#14100A}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(201,162,75,.35)}
+.btn-line{border:1px solid var(--gold-soft);color:var(--white)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-line);padding:6px 11px}
+[data-rv]{opacity:0}
+body.no-motion [data-rv],body.still [data-rv]{opacity:1!important;transform:none!important}
+
+/* ---------- hero ---------- */
+#hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:130px 0 0;
+  background:radial-gradient(ellipse 120% 70% at 50% 0%,#0B1B47 0%,var(--navy) 46%,var(--navy-deep) 100%)}
+.galaxy-bg{position:absolute;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(180deg,rgba(5,15,44,.55),rgba(3,8,26,.82) 60%,rgba(3,8,26,.97)),url('assets/brand-galaxy.webp');background-size:cover;background-position:50% 40%;opacity:.5}
+#gl{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.hero-inner{position:relative;z-index:3;text-align:center;padding:0 6vw}
+.hero-mark{width:min(168px,26vw);margin:0 auto;filter:drop-shadow(0 0 46px rgba(201,162,75,.4));animation:markfloat 7s ease-in-out infinite}
+@keyframes markfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.hero-eyebrow{margin-top:34px}
+h1.hero-h{margin-top:22px;font-weight:900;text-transform:uppercase;line-height:.94;letter-spacing:-.015em;font-size:clamp(52px,11.5vw,164px)}
+h1.hero-h .mask{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+h1.hero-h .line{display:block;will-change:transform}
+h1.hero-h .thin{font-weight:300;letter-spacing:.13em;color:var(--gold)}
+.hero-one{margin:30px auto 0;font-size:clamp(16.5px,1.6vw,22px);font-weight:300;color:var(--white);max-width:780px;line-height:1.6}
+.hero-sub{margin:14px auto 0;font-size:14.5px;font-weight:300;color:var(--dim);max-width:620px;line-height:1.7}
+.hero-btns{display:flex;gap:14px;justify-content:center;margin-top:36px;flex-wrap:wrap}
+.hero-stats{position:relative;z-index:3;margin-top:64px;border-top:1px solid var(--gold-line);background:rgba(3,8,26,.55);backdrop-filter:blur(6px)}
+.hero-stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);}
+.hstat{padding:26px 18px 30px;text-align:center;border-left:1px solid rgba(201,162,75,.12)}
+.hstat:first-child{border-left:none}
+.hstat .n{font-size:clamp(30px,3.6vw,48px);font-weight:900;color:var(--gold);line-height:1;font-variant-numeric:tabular-nums}
+.hstat .l{margin-top:9px;font-size:10.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--dim)}
+.scroll-cue{position:absolute;left:50%;bottom:118px;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--faint)}
+.scroll-cue .w{font-size:9.5px;letter-spacing:.5em;text-transform:uppercase}
+.scroll-cue .bar{width:1px;height:44px;background:linear-gradient(180deg,var(--gold),transparent);animation:cue 2.2s ease-in-out infinite;transform-origin:top}
+@keyframes cue{0%,100%{transform:scaleY(.35);opacity:.4}50%{transform:scaleY(1);opacity:1}}
+@media(max-width:900px){.scroll-cue{display:none}}
+/* 2D fallback tiles (WebGL off / small screens) */
+.tiles2d{display:none;position:relative;z-index:3;max-width:1060px;margin:44px auto 0;padding:0 6vw;grid-template-columns:repeat(4,1fr);gap:14px}
+body.no3d .tiles2d{display:grid}
+body.no3d #gl{display:none}
+.tile2d{border:1px solid var(--gold-line);background:linear-gradient(160deg,rgba(20,34,74,.85),rgba(8,18,51,.9));padding:20px 18px;text-align:left;backdrop-filter:blur(4px)}
+.tile2d .tn{font-size:11px;font-weight:800;letter-spacing:.3em;color:var(--gold)}
+.tile2d h3{font-size:17px;font-weight:800;margin-top:8px;text-transform:uppercase;letter-spacing:.02em}
+.tile2d p{font-size:12.5px;color:var(--dim);line-height:1.55;margin-top:6px}
+@media(max-width:820px){.tiles2d{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.hero-stats .wrap{grid-template-columns:1fr 1fr}.hstat:nth-child(3){border-left:none}}
+
+/* ---------- marquee ---------- */
+.marquee{border-top:1px solid var(--gold-line);border-bottom:1px solid var(--gold-line);background:#040B24;overflow:hidden;padding:20px 0}
+.mq-track{display:flex;width:max-content;animation:mq 30s linear infinite}
+.mq-track span{font-size:15px;font-weight:800;letter-spacing:.42em;text-transform:uppercase;color:rgba(246,247,249,.5);padding:0 34px;white-space:nowrap}
+.mq-track b{color:var(--gold);font-weight:400}
+@keyframes mq{to{transform:translateX(-50%)}}
+body.no-motion .mq-track,body.still .mq-track{animation:none}
+</style>
+</head>
+<body id="top">
+<div id="grain" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<nav>
+  <a class="brand" href="#top"><img src="assets/agency-universe-logo-icon.png?v=2" alt="">The Agency Universe</a>
+  <ul>
+    <li><a href="#flagships">Storefronts</a></li>
+    <li><a href="#numbers">Numbers</a></li>
+    <li><a href="#kits">Kits</a></li>
+    <li><a href="#merch">Merch</a></li>
+    <li><a href="#steps">Steps</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a class="nav-cta" href="https://payhip.com/AgencyUniverseStore">Shop the store</a>
+</nav>
+
+<main>
+<!-- ================= HERO ================= -->
+<header id="hero">
+  <div class="galaxy-bg" id="galaxyBg" aria-hidden="true"></div>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="hero-inner">
+    <img class="hero-mark" id="heroMark" src="assets/hero-mark.png" alt="The Agency Universe">
+    <p class="eyebrow hero-eyebrow">Grand Rapids, MI · Four Storefronts · One Roof</p>
+    <h1 class="hero-h" aria-label="The Agency Universe">
+      <span class="mask"><span class="line" data-hl>The Agency</span></span>
+      <span class="mask"><span class="line thin" data-hl>Universe</span></span>
+    </h1>
+    <p class="hero-one">Short-form clips, digital templates, original merch, and self-serve kits — built in Grand Rapids, priced up front.</p>
+    <p class="hero-sub">Four independent storefronts under one roof. No sales calls, no retainers you don't need, no middlemen — pick a door, see the price, get the work.</p>
+    <div class="hero-btns">
+      <a class="btn btn-gold" href="#flagships">Meet the storefronts</a>
+      <a class="btn btn-line" href="#kits">Browse the kits</a>
+    </div>
+  </div>
+  <div class="tiles2d" id="tiles2d" aria-hidden="true">
+    <div class="tile2d"><div class="tn">01</div><h3>Clip Pharmacy</h3><p>Licensed short-form clips, tracked through Content Rewards.</p></div>
+    <div class="tile2d"><div class="tn">02</div><h3>Stockpile Media</h3><p>Templates, spreadsheets &amp; printables — $7–$39, instant.</p></div>
+    <div class="tile2d"><div class="tn">03</div><h3>Merch Lab</h3><p>Original apparel, printed on demand. Tees from $16.24.</p></div>
+    <div class="tile2d"><div class="tn">04</div><h3>Signal Labs</h3><p>Self-serve web/AI kits &amp; cleared audio packs ($19–$39).</p></div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><span class="w">Scroll</span><span class="bar"></span></div>
+  <div class="hero-stats">
+    <div class="wrap">
+      <div class="hstat"><div class="n"><span data-count="4">0</span></div><div class="l">Storefronts</div></div>
+      <div class="hstat"><div class="n"><span data-count="35">0</span>+</div><div class="l">Products live</div></div>
+      <div class="hstat"><div class="n">$7–$<span data-count="39">0</span></div><div class="l">Every kit price</div></div>
+      <div class="hstat"><div class="n"><span data-count="24">0</span>/7</div><div class="l">Self-serve checkout</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="mq-track" id="mqTrack">
+    <span>Clip Pharmacy <b>✦</b></span><span>Stockpile Media <b>✦</b></span><span>Merch Lab <b>✦</b></span><span>Signal Labs <b>✦</b></span><span>Grand Rapids, MI <b>✦</b></span><span>Priced Up Front <b>✦</b></span>
+  </div>
+</div>
+<style>
+/* ---------- flagship detail sections ---------- */
+.flag{padding:110px 0;border-top:1px solid rgba(201,162,75,.10);overflow:hidden}
+.flag:first-of-type{border-top:none}
+.flag-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;position:relative;z-index:1}
+.flag.flip .flag-grid{direction:rtl}
+.flag.flip .flag-grid>*{direction:ltr}
+.flag-ghost{position:absolute;top:6px;font-size:clamp(200px,26vw,380px);font-weight:900;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(201,162,75,.13);z-index:0;user-select:none;pointer-events:none}
+.flag-ghost.l{left:-10px}.flag-ghost.r{right:-10px}
+.flag-name{font-size:clamp(42px,5.6vw,78px);font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:-.01em;margin-top:16px}
+.flag-desc{margin-top:22px;font-size:17px;font-weight:300;line-height:1.7;color:#C7D0E4;max-width:560px}
+.flag-desc strong{color:var(--white);font-weight:600}
+.spec{margin-top:34px;border-top:1px solid var(--gold-line)}
+.spec-row{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:13px 2px;border-bottom:1px solid rgba(201,162,75,.12);font-size:14.5px}
+.spec-row .k{font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);padding-top:3px}
+.spec-row .v{color:var(--dim);line-height:1.55}
+.spec-row .v b{color:var(--white);font-weight:600}
+.flag-foot{display:flex;align-items:center;gap:26px;margin-top:34px;flex-wrap:wrap}
+.flag-price{font-size:30px;font-weight:900;color:var(--gold);white-space:nowrap}
+.flag-price small{display:block;font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--faint);margin-top:4px}
+.panel{position:relative;border:1px solid var(--gold-line);background:linear-gradient(165deg,var(--panel-2),var(--panel) 55%,#060D29);padding:38px 36px;min-height:420px;display:flex;flex-direction:column;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.panel::before{content:"";position:absolute;inset:10px;border:1px solid rgba(201,162,75,.08);pointer-events:none}
+.panel .p-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--faint)}
+.panel .p-head b{color:var(--gold);font-weight:800}
+.panel .p-big{font-size:clamp(64px,7vw,104px);font-weight:900;line-height:.95;color:var(--white);margin-top:26px}
+.panel .p-big em{font-style:normal;color:var(--gold)}
+.panel .p-rows{margin-top:auto;padding-top:28px}
+.p-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid rgba(201,162,75,.13);font-size:14px}
+.p-row span{color:var(--faint);letter-spacing:.06em}
+.p-row b{color:var(--white);font-weight:600;text-align:right}
+.p-row b.gold{color:var(--gold)}
+.panel .rack{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.panel .rack figure{border:1px solid rgba(201,162,75,.14);background:#0A1430;padding:10px}
+.panel .rack img{width:100%;height:150px;object-fit:contain}
+.panel .rack figcaption{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);text-align:center;margin-top:8px;line-height:1.5}
+.wave{display:flex;align-items:flex-end;gap:5px;height:74px;margin-top:30px}
+.wave i{flex:1;background:linear-gradient(180deg,var(--gold),rgba(201,162,75,.15));min-height:6px}
+@media(max-width:960px){.flag-grid{grid-template-columns:1fr;gap:40px}.flag.flip .flag-grid{direction:ltr}.panel{min-height:0}.flag-ghost{font-size:180px}}
+@media(max-width:480px){.spec-row{grid-template-columns:1fr;gap:4px}.panel .rack img{height:110px}}
+</style>
+
+<!-- ================= FLAGSHIPS ================= -->
+<div id="flagships">
+<div class="wrap" style="padding-top:110px">
+  <div class="xhead" data-rv><span class="xnum">01</span><span class="xtitle">The Flagships</span><span class="xnote">Four storefronts · Each one detailed below</span></div>
+</div>
+
+<!-- 01 CLIP PHARMACY -->
+<section class="flag" id="clip-pharmacy">
+  <div class="flag-ghost r" data-plx="30">01</div>
+  <div class="wrap flag-grid">
+    <div>
+      <p class="eyebrow" data-rv>Flagship 01 — Short-Form Media</p>
+      <h2 class="flag-name" data-rv>Clip<br>Pharmacy</h2>
+      <p class="flag-desc" data-rv><strong>Licensed short-form clip campaigns</strong> across TikTok, Reels, and YouTube Shorts. We turn music, podcasts, gaming, and creator footage into native 9:16 clips built for algorithmic reach — tracked and licensed through Content Rewards.</p>
+      <div class="spec" data-rv>
+        <div class="spec-row"><span class="k">What's inside</span><span class="v">Clip campaigns cut from <b>music, podcasts, gaming &amp; creator footage</b></span></div>
+        <div class="spec-row"><span class="k">Format</span><span class="v">Native <b>9:16 vertical video</b>, cut for the feed</span></div>
+        <div class="spec-row"><span class="k">Platforms</span><span class="v">TikTok · Instagram Reels · YouTube Shorts</span></div>
+        <div class="spec-row"><span class="k">Licensing</span><span class="v">Tracked and licensed through <b>Content Rewards</b></span></div>
+        <div class="spec-row"><span class="k">Delivery</span><span class="v">Published to the channel — watch free, no checkout</span></div>
+      </div>
+      <div class="flag-foot" data-rv>
+        <div class="flag-price">Free<small>To watch, on the channel</small></div>
+        <a class="btn btn-gold" href="https://www.youtube.com/@TheAgencyUniverse">Watch on YouTube</a>
+      </div>
+    </div>
+    <div class="panel" data-rv data-tilt>
+      <div class="p-head"><span>Now Playing</span><b>9:16 · Vertical</b></div>
+      <div class="p-big">Clips,<br>cut <em>native.</em></div>
+      <div class="p-rows">
+        <div class="p-row"><span>Source footage</span><b>Music · Podcasts · Gaming</b></div>
+        <div class="p-row"><span>Output</span><b>Shorts / Reels / TikTok</b></div>
+        <div class="p-row"><span>Rights</span><b class="gold">Licensed via Content Rewards</b></div>
+        <div class="p-row"><span>Channel</span><b>@TheAgencyUniverse</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 STOCKPILE MEDIA -->
+<section class="flag flip band" id="stockpile-media">
+  <div class="flag-ghost l" data-plx="30">02</div>
+  <div class="wrap flag-grid">
+    <div>
+      <p class="eyebrow" data-rv>Flagship 02 — Digital Downloads</p>
+      <h2 class="flag-name" data-rv>Stockpile<br>Media</h2>
+      <p class="flag-desc" data-rv><strong>Instant-download templates, spreadsheets, SVGs, and printables.</strong> Practical tools for skilled trades, small business ops, personal budgets, and seasonal projects — one-time flat prices, instant file delivery, zero subscriptions.</p>
+      <div class="spec" data-rv>
+        <div class="spec-row"><span class="k">What's inside</span><span class="v"><b>35+ products</b> — calculators, trackers, template packs, printables</span></div>
+        <div class="spec-row"><span class="k">Made for</span><span class="v">Skilled trades · Small business ops · Personal budgets · Seasonal projects</span></div>
+        <div class="spec-row"><span class="k">Format</span><span class="v">Digital files — spreadsheets, templates, SVGs, printables</span></div>
+        <div class="spec-row"><span class="k">Price range</span><span class="v"><b>$7–$39</b>, one-time flat price</span></div>
+        <div class="spec-row"><span class="k">Delivery</span><span class="v">Instant file delivery through Payhip</span></div>
+        <div class="spec-row"><span class="k">Subscriptions</span><span class="v"><b>None.</b> Buy it once, keep it.</span></div>
+      </div>
+      <div class="flag-foot" data-rv>
+        <div class="flag-price">$7–$39<small>One-time · Instant download</small></div>
+        <a class="btn btn-gold" href="https://payhip.com/AgencyUniverseStore">Shop Stockpile Media</a>
+      </div>
+    </div>
+    <div class="panel" data-rv data-tilt>
+      <div class="p-head"><span>On the shelf</span><b>35+ Live</b></div>
+      <div class="p-rows" style="margin-top:26px">
+        <div class="p-row"><span>Contractor Estimate &amp; Job Costing Calculator</span><b class="gold">$34</b></div>
+        <div class="p-row"><span>Zero-Based Budget &amp; Bill Tracker</span><b class="gold">$29</b></div>
+        <div class="p-row"><span>SOP &amp; Onboarding Templates + Tracker</span><b class="gold">$24</b></div>
+        <div class="p-row"><span>Letters from Santa Pack</span><b class="gold">$9</b></div>
+        <div class="p-row"><span>Holiday Gift Tags &amp; Cards</span><b class="gold">$7</b></div>
+        <div class="p-row"><span>Full store</span><b>payhip.com/AgencyUniverseStore</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 MERCH LAB -->
+<section class="flag" id="merch-lab">
+  <div class="flag-ghost r" data-plx="30">03</div>
+  <div class="wrap flag-grid">
+    <div>
+      <p class="eyebrow" data-rv>Flagship 03 — Original Apparel</p>
+      <h2 class="flag-name" data-rv>Merch<br>Lab</h2>
+      <p class="flag-desc" data-rv><strong>Insider trade, audio-engineer, and Midwest apparel, printed on demand.</strong> Original graphics made for people who actually do the work: HVAC, electrical, live sound, and Michigan culture. Zero generic clipart.</p>
+      <div class="spec" data-rv>
+        <div class="spec-row"><span class="k">What's inside</span><span class="v">Original designs — <b>Keep It Under Zero</b>, <b>Detroit, Michigan</b>, the studio mark</span></div>
+        <div class="spec-row"><span class="k">Made for</span><span class="v">HVAC · Electrical · Live sound · Michigan culture</span></div>
+        <div class="spec-row"><span class="k">Format</span><span class="v">Printed on demand — made when you order it</span></div>
+        <div class="spec-row"><span class="k">Price</span><span class="v">Tees from <b>$16.24</b></span></div>
+        <div class="spec-row"><span class="k">Shops</span><span class="v">Zazzle + Spreadshirt — two storefronts, same designs</span></div>
+        <div class="spec-row"><span class="k">Artwork</span><span class="v">Original graphics only. <b>Zero generic clipart.</b></span></div>
+      </div>
+      <div class="flag-foot" data-rv>
+        <div class="flag-price">$16.24+<small>Tees · Printed on demand</small></div>
+        <a class="btn btn-gold" href="https://www.zazzle.com/store/theagencyuniverse">Shop on Zazzle</a>
+        <a class="btn btn-line" href="https://the-agency-universe.myspreadshop.com/">Spreadshirt</a>
+      </div>
+    </div>
+    <div class="panel" data-rv data-tilt>
+      <div class="p-head"><span>On the rack</span><b>3 Pieces</b></div>
+      <div class="rack">
+        <figure><img src="assets/merch-keep-it-under-zero.webp" alt="Keep It Under Zero tee design"><figcaption>Keep It Under Zero</figcaption></figure>
+        <figure><img src="assets/merch-michigan-weather.webp" alt="Detroit, Michigan tee design"><figcaption>Detroit, Michigan</figcaption></figure>
+        <figure><img src="assets/merch-agency-universe.webp" alt="The Agency Universe mark tee design"><figcaption>The Studio Mark</figcaption></figure>
+      </div>
+      <div class="p-rows">
+        <div class="p-row"><span>Fulfilment</span><b>Print-on-demand</b></div>
+        <div class="p-row"><span>Inventory held</span><b class="gold">None — printed per order</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 SIGNAL LABS -->
+<section class="flag flip band" id="signal-labs">
+  <div class="flag-ghost l" data-plx="30">04</div>
+  <div class="wrap flag-grid">
+    <div>
+      <p class="eyebrow" data-rv>Flagship 04 — Audio &amp; Self-Serve Kits</p>
+      <h2 class="flag-name" data-rv>Signal<br>Labs</h2>
+      <p class="flag-desc" data-rv><strong>Original sample packs, creator utilities, and self-serve web/AI kits.</strong> 100% cleared audio packs and ready-to-launch one-page website + AI FAQ bot kits ($19–$39). Instant checkout, 24/7 — no discovery calls required.</p>
+      <div class="spec" data-rv>
+        <div class="spec-row"><span class="k">What's inside</span><span class="v">Self-serve <b>website + AI FAQ bot kits</b> and original audio packs</span></div>
+        <div class="spec-row"><span class="k">Audio</span><span class="v"><b>100% cleared</b> original sample packs</span></div>
+        <div class="spec-row"><span class="k">Lead kit</span><span class="v">SL-KIT-001 — one-page website + AI FAQ bot, <b>$39</b></span></div>
+        <div class="spec-row"><span class="k">Price range</span><span class="v"><b>($19–$39)</b>, one-time</span></div>
+        <div class="spec-row"><span class="k">Delivery</span><span class="v">Instant checkout, 24/7</span></div>
+        <div class="spec-row"><span class="k">Calls required</span><span class="v"><b>None.</b> No discovery calls, no quotes.</span></div>
+      </div>
+      <div class="flag-foot" data-rv>
+        <div class="flag-price">$19–$39<small>One-time · Instant checkout</small></div>
+        <a class="btn btn-gold" href="https://payhip.com/b/qHNBZ">Get SL-KIT-001 — $39</a>
+      </div>
+    </div>
+    <div class="panel" data-rv data-tilt>
+      <div class="p-head"><span>Signal Chain</span><b>100% Cleared</b></div>
+      <div class="wave" aria-hidden="true"><i style="height:38%"></i><i style="height:62%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:96%"></i><i style="height:70%"></i><i style="height:44%"></i><i style="height:82%"></i><i style="height:58%"></i><i style="height:100%"></i><i style="height:66%"></i><i style="height:40%"></i><i style="height:78%"></i><i style="height:54%"></i><i style="height:90%"></i><i style="height:62%"></i></div>
+      <div class="p-rows">
+        <div class="p-row"><span>SL-KIT-001 — Website + AI FAQ Bot Kit</span><b class="gold">$39</b></div>
+        <div class="p-row"><span>SL-KIT-002 — Creator Media Kit &amp; Rate Card</span><b class="gold">$29</b></div>
+        <div class="p-row"><span>Audio packs</span><b>Original · Cleared</b></div>
+        <div class="p-row"><span>Checkout</span><b class="gold">Instant · 24/7</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+<style>
+/* ---------- by the numbers ---------- */
+.num-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.num-card{border:1px solid var(--gold-line);background:linear-gradient(170deg,var(--panel-2),#060D29);padding:36px 28px 30px;position:relative;overflow:hidden;transition:border-color .3s,transform .3s var(--ease)}
+.num-card:hover{border-color:var(--gold-soft);transform:translateY(-4px)}
+.num-card::after{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,var(--gold),transparent)}
+.num-card .big{font-size:clamp(64px,7.5vw,104px);font-weight:900;line-height:.95;color:var(--gold);font-variant-numeric:tabular-nums}
+.num-card .cap{margin-top:14px;font-size:15px;font-weight:700;letter-spacing:.04em}
+.num-card .sub{margin-top:6px;font-size:13.5px;color:var(--dim);line-height:1.6}
+.num-strip{margin-top:18px;border:1px solid rgba(201,162,75,.14);padding:18px 26px;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--dim)}
+.num-strip b{color:var(--gold);font-weight:800}
+@media(max-width:960px){.num-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.num-grid{grid-template-columns:1fr}}
+
+/* ---------- kits ---------- */
+.kit-feature{display:grid;grid-template-columns:1.15fr .85fr;gap:0;border:1px solid var(--gold);background:linear-gradient(120deg,#16224A,#0A1738);margin-bottom:18px;overflow:hidden}
+.kit-feature .kf-body{padding:44px 44px 40px}
+.kit-feature h3{font-size:clamp(28px,3.4vw,44px);font-weight:900;line-height:1.05;margin-top:16px}
+.kit-feature p{margin-top:14px;font-size:15.5px;font-weight:300;color:#C7D0E4;line-height:1.65;max-width:520px}
+.kit-feature .kf-side{border-left:1px solid var(--gold-line);padding:44px 40px;display:flex;flex-direction:column;justify-content:center;gap:8px;background:rgba(3,8,26,.35)}
+.kf-price{font-size:clamp(56px,6vw,84px);font-weight:900;color:var(--gold);line-height:1}
+.kf-side .per{font-size:11.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--faint)}
+.kit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.kit-card{border:1px solid var(--gold-line);background:linear-gradient(170deg,var(--panel),#060D29);padding:30px 28px;display:flex;flex-direction:column;transition:border-color .3s,transform .3s var(--ease),box-shadow .3s}
+.kit-card:hover{border-color:var(--gold-soft);transform:translateY(-5px);box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.kit-card .kc-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.kit-card .sku{font-size:11px;font-weight:800;letter-spacing:.26em;color:var(--faint)}
+.kit-card h3{font-size:20px;font-weight:800;line-height:1.25;margin-top:16px}
+.kit-card p{font-size:14px;font-weight:300;color:var(--dim);line-height:1.6;margin-top:10px;flex:1}
+.kit-card .kc-foot{display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid rgba(201,162,75,.13)}
+.kit-card .price{font-size:27px;font-weight:900;color:var(--gold)}
+.kit-card .get{font-size:11.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--white);border-bottom:1px solid var(--gold);padding-bottom:4px;transition:color .25s}
+.kit-card .get:hover{color:var(--gold)}
+@media(max-width:960px){.kit-grid{grid-template-columns:1fr 1fr}.kit-feature{grid-template-columns:1fr}.kit-feature .kf-side{border-left:none;border-top:1px solid var(--gold-line)}}
+@media(max-width:600px){.kit-grid{grid-template-columns:1fr}}
+
+/* ---------- merch pieces ---------- */
+.piece-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.piece{border:1px solid var(--gold-line);background:#0A1430;overflow:hidden;transition:border-color .3s}
+.piece:hover{border-color:var(--gold-soft)}
+.piece .imgbox{background:radial-gradient(ellipse at 50% 40%,#12204A,#081233);height:300px;display:flex;align-items:center;justify-content:center;padding:22px;overflow:hidden}
+.piece .imgbox img{max-height:100%;max-width:100%;transition:transform .6s var(--ease)}
+.piece:hover .imgbox img{transform:scale(1.07) rotate(-1deg)}
+.piece .b{padding:26px 26px 28px}
+.piece .pno{font-size:11px;font-weight:800;letter-spacing:.3em;color:var(--gold)}
+.piece h3{font-size:23px;font-weight:800;line-height:1.2;margin-top:10px}
+.piece p{font-size:14px;font-weight:300;color:var(--dim);line-height:1.6;margin-top:9px}
+.piece .shops{display:flex;gap:10px;margin-top:20px}
+.piece .shops a{flex:1;text-align:center;font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--gold-line);padding:12px 0;transition:border-color .25s,color .25s,background .25s}
+.piece .shops a:hover{border-color:var(--gold);color:var(--gold)}
+.piece .shops a.primary{background:var(--gold);color:#14100A;border-color:var(--gold)}
+.piece .shops a.primary:hover{background:#D8B25E;color:#14100A}
+@media(max-width:960px){.piece-grid{grid-template-columns:1fr}.piece .imgbox{height:260px}}
+</style>
+
+<!-- ================= BY THE NUMBERS ================= -->
+<section class="sec" id="numbers">
+  <div class="wrap">
+    <div class="xhead" data-rv><span class="xnum">02</span><span class="xtitle">By the Numbers</span><span class="xnote">Counted from the live shelves — nothing rounded up</span></div>
+    <div class="num-grid">
+      <div class="num-card" data-rv><div class="big"><span data-count="35">0</span>+</div><div class="cap">Products live on Payhip</div><p class="sub">Templates, calculators, kits and packs — on the shelf right now, not “coming soon.”</p></div>
+      <div class="num-card" data-rv><div class="big"><span data-count="4">0</span></div><div class="cap">Storefronts, one roof</div><p class="sub">Clip Pharmacy, Stockpile Media, Merch Lab and Signal Labs — each independent, all under one studio.</p></div>
+      <div class="num-card" data-rv><div class="big"><span data-count="3">0</span></div><div class="cap">Flat-rate Fiverr gigs</div><p class="sub">Starter Build, Starter Care and the FAQ Chatbot — ordered direct, priced on Fiverr.</p></div>
+      <div class="num-card" data-rv><div class="big">$<span data-count="0">0</span></div><div class="cap">Subscriptions</div><p class="sub">Every price on this site is one-time. Buy it once, keep it — nothing renews.</p></div>
+    </div>
+    <div class="num-strip" data-rv><span><b>2</b>&nbsp; Merch shops</span><span><b>$7–$39</b>&nbsp; Kit price range</span><span><b>24/7</b>&nbsp; Self-serve checkout</span><span><b>1</b>&nbsp; Inbox for everything</span></div>
+  </div>
+</section>
+
+<!-- ================= THE KITS ================= -->
+<section class="sec band" id="kits">
+  <div class="wrap">
+    <div class="xhead" data-rv><span class="xnum">03</span><span class="xtitle">The Kits</span><span class="xnote">Sold on Payhip · Instant delivery · One-time prices</span></div>
+    <div class="kit-feature" data-rv>
+      <div class="kf-body">
+        <span class="tag">Featured · Signal Labs</span>
+        <h3>SL-KIT-001 — Contractor One-Page Website + AI FAQ Bot Kit</h3>
+        <p>The ready-to-launch kit: a one-page website plus an AI FAQ bot for your business, packaged to set up yourself — no discovery calls, no waiting on a developer.</p>
+        <div style="margin-top:26px"><a class="btn btn-gold" href="https://payhip.com/b/qHNBZ">Get the kit</a></div>
+      </div>
+      <div class="kf-side">
+        <div class="kf-price">$39</div>
+        <div class="per">One-time · Instant download</div>
+        <div class="per" style="color:var(--dim);letter-spacing:.14em;text-transform:none;font-weight:400;font-size:13.5px">Website template + AI FAQ bot · Sold via Payhip</div>
+      </div>
+    </div>
+    <div class="kit-grid">
+      <div class="kit-card" data-rv>
+        <div class="kc-top"><span class="sku">SM-KIT-001</span><span class="tag">Spreadsheet</span></div>
+        <h3>Contractor Estimate &amp; Job Costing Calculator</h3>
+        <p>Price jobs with the numbers in front of you — estimates and job costing in one working sheet.</p>
+        <div class="kc-foot"><span class="price">$34</span><a class="get" href="https://payhip.com/b/Xf5Rv">Get it →</a></div>
+      </div>
+      <div class="kit-card" data-rv>
+        <div class="kc-top"><span class="sku">SM-KIT-002</span><span class="tag">Spreadsheet</span></div>
+        <h3>Zero-Based Budget &amp; Bill Tracker</h3>
+        <p>Every dollar assigned a job before the month starts — budget and bills in one tracker.</p>
+        <div class="kc-foot"><span class="price">$29</span><a class="get" href="https://payhip.com/b/5dCf3">Get it →</a></div>
+      </div>
+      <div class="kit-card" data-rv>
+        <div class="kc-top"><span class="sku">SL-KIT-002</span><span class="tag">Template Pack</span></div>
+        <h3>Creator Media Kit &amp; Sponsor Rate Card</h3>
+        <p>The Signal Labs media kit and rate card for creators pitching sponsors.</p>
+        <div class="kc-foot"><span class="price">$29</span><a class="get" href="https://payhip.com/b/1oVpn">Get it →</a></div>
+      </div>
+      <div class="kit-card" data-rv>
+        <div class="kc-top"><span class="sku">SM-KIT-003</span><span class="tag">Templates + Tracker</span></div>
+        <h3>SOP &amp; Onboarding Templates + Tracker</h3>
+        <p>Standard operating procedures and onboarding templates, with a tracker to run them.</p>
+        <div class="kc-foot"><span class="price">$24</span><a class="get" href="https://payhip.com/b/oKiTw">Get it →</a></div>
+      </div>
+      <div class="kit-card" data-rv>
+        <div class="kc-top"><span class="sku">FREE</span><span class="tag">Checklist</span></div>
+        <h3>Free Website Readiness Checklist</h3>
+        <p>The Signal Labs pre-build checklist — everything to line up before a website build, free on Payhip.</p>
+        <div class="kc-foot"><span class="price">$0</span><a class="get" href="https://payhip.com/b/6wjpB">Get it free →</a></div>
+      </div>
+      <div class="kit-card" data-rv>
+        <div class="kc-top"><span class="sku">THE STORE</span><span class="tag">35+ Products</span></div>
+        <h3>Everything else on the shelf</h3>
+        <p>Budget planners, forms packs, invitation templates, seasonal packs and more — the full Stockpile Media store runs $7–$39.</p>
+        <div class="kc-foot"><span class="price">$7–$39</span><a class="get" href="https://payhip.com/AgencyUniverseStore">Browse all →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MERCH LAB — THE PIECES ================= -->
+<section class="sec" id="merch">
+  <div class="wrap">
+    <div class="xhead" data-rv><span class="xnum">04</span><span class="xtitle">Merch Lab — The Pieces</span><span class="xnote">Printed on demand · Tees from $16.24</span></div>
+    <div class="piece-grid">
+      <div class="piece" data-rv data-tilt>
+        <div class="imgbox"><img src="assets/merch-keep-it-under-zero.webp" alt="Keep It Under Zero — Life at −6dB tee"></div>
+        <div class="b">
+          <div class="pno">Piece 01</div>
+          <h3>Keep It Under Zero — Life at −6dB</h3>
+          <p>For the audio people who live by the meter.</p>
+          <div class="shops"><a class="primary" href="https://www.zazzle.com/store/theagencyuniverse">Zazzle</a><a href="https://the-agency-universe.myspreadshop.com/">Spreadshirt</a></div>
+        </div>
+      </div>
+      <div class="piece" data-rv data-tilt>
+        <div class="imgbox"><img src="assets/merch-michigan-weather.webp" alt="Detroit, Michigan tee"></div>
+        <div class="b">
+          <div class="pno">Piece 02</div>
+          <h3>Detroit, Michigan</h3>
+          <p>Est. weather: unpredictable. If you know, you know.</p>
+          <div class="shops"><a class="primary" href="https://www.zazzle.com/store/theagencyuniverse">Zazzle</a><a href="https://the-agency-universe.myspreadshop.com/">Spreadshirt</a></div>
+        </div>
+      </div>
+      <div class="piece" data-rv data-tilt>
+        <div class="imgbox"><img src="assets/merch-agency-universe.webp" alt="The Agency Universe mark tee"></div>
+        <div class="b">
+          <div class="pno">Piece 03</div>
+          <h3>The Agency Universe</h3>
+          <p>Our own mark — the brand's signature design, straight from the studio logo.</p>
+          <div class="shops"><a class="primary" href="https://www.zazzle.com/store/theagencyuniverse">Zazzle</a><a href="https://the-agency-universe.myspreadshop.com/">Spreadshirt</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+/* ---------- four steps ---------- */
+.steps-track{position:relative;margin-top:10px}
+.steps-line{position:absolute;top:44px;left:0;height:2px;width:100%;background:rgba(201,162,75,.15)}
+.steps-fill{height:100%;width:100%;background:linear-gradient(90deg,var(--gold),#E8CD8A);transform:scaleX(0);transform-origin:left}
+body.no-motion .steps-fill,body.still .steps-fill{transform:scaleX(1)}
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative}
+.step{padding-right:8px}
+.step .sno{width:88px;height:88px;border:1px solid var(--gold-soft);background:var(--navy-deep);display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;color:var(--gold);position:relative;z-index:1}
+.step h3{font-size:21px;font-weight:800;margin-top:24px;text-transform:uppercase;letter-spacing:.02em}
+.step p{font-size:14.5px;font-weight:300;color:var(--dim);line-height:1.65;margin-top:10px;max-width:260px}
+@media(max-width:960px){.steps-grid{grid-template-columns:1fr 1fr}.steps-line{display:none}}
+@media(max-width:520px){.steps-grid{grid-template-columns:1fr}}
+
+/* ---------- three ways ---------- */
+.ways-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.way{border:1px solid var(--gold-line);background:linear-gradient(175deg,var(--panel),#060D29);padding:40px 34px;display:flex;flex-direction:column;transition:transform .3s var(--ease),border-color .3s}
+.way:hover{transform:translateY(-5px);border-color:var(--gold-soft)}
+.way.hot{border-color:var(--gold);background:linear-gradient(170deg,#182757,#0A1738);box-shadow:0 34px 70px rgba(0,0,0,.45);position:relative}
+.way .w-badge{position:absolute;top:-13px;left:34px;background:var(--gold);color:#14100A;font-size:10.5px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;padding:6px 12px}
+.way .w-kicker{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.way h3{font-size:26px;font-weight:900;margin-top:14px;line-height:1.15}
+.way .w-price{font-size:40px;font-weight:900;color:var(--gold);margin-top:20px;line-height:1}
+.way .w-price small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);margin-top:7px}
+.way ul{list-style:none;margin-top:24px;flex:1}
+.way li{font-size:14.5px;color:var(--dim);line-height:1.55;padding:11px 0 11px 24px;border-top:1px solid rgba(201,162,75,.12);position:relative}
+.way li::before{content:"—";position:absolute;left:0;color:var(--gold)}
+.way li b{color:var(--white);font-weight:600}
+.way .btn{margin-top:28px;text-align:center}
+@media(max-width:960px){.ways-grid{grid-template-columns:1fr}}
+
+/* ---------- faq ---------- */
+.faq-list{border-top:1px solid var(--gold-line)}
+.faq-item{border-bottom:1px solid var(--gold-line)}
+.faq-q{width:100%;background:none;border:none;color:var(--white);display:flex;align-items:center;gap:20px;text-align:left;padding:26px 4px;cursor:pointer;font-family:inherit}
+.faq-q .qn{font-size:12px;font-weight:800;letter-spacing:.24em;color:var(--gold)}
+.faq-q .qt{font-size:clamp(17px,2vw,21px);font-weight:700;line-height:1.3;flex:1}
+.faq-q .qi{font-size:26px;font-weight:300;color:var(--gold);transition:transform .35s var(--ease);line-height:1}
+.faq-item.open .qi{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+.faq-a .in{padding:0 4px 28px 52px;font-size:15.5px;font-weight:300;color:var(--dim);line-height:1.7;max-width:820px}
+.faq-a a{color:var(--gold);border-bottom:1px solid var(--gold-soft)}
+@media(max-width:600px){.faq-a .in{padding-left:4px}}
+
+/* ---------- about / contact ---------- */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:60px}
+.about-p{font-size:19px;font-weight:300;line-height:1.75;color:#C7D0E4;margin-bottom:20px}
+.about-p strong{color:var(--white);font-weight:700}
+.about-meta{border:1px solid var(--gold-line);padding:30px 30px 22px;background:rgba(3,8,26,.4)}
+.about-meta .p-row:first-child{border-top:none;padding-top:0}
+.email-huge{display:inline-block;margin-top:10px;font-weight:900;font-size:clamp(23px,4.2vw,54px);letter-spacing:-.01em;border-bottom:3px solid var(--gold);padding-bottom:10px;transition:color .25s;overflow-wrap:anywhere}
+.email-huge:hover{color:var(--gold)}
+.contact-lines{margin-top:30px;display:flex;gap:34px;flex-wrap:wrap;font-size:15px;color:var(--dim)}
+.contact-lines b{color:var(--white)}
+.contact-lines a:hover{color:var(--gold)}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--gold-line);background:#02061A;padding:70px 0 0;position:relative;z-index:2}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;padding-bottom:54px}
+.foot-brand img{width:44px;height:44px}
+.foot-brand .fb-name{font-weight:800;letter-spacing:.3em;font-size:12.5px;text-transform:uppercase;margin-top:16px}
+.foot-brand p{font-size:13.5px;font-weight:300;color:var(--faint);line-height:1.65;margin-top:12px;max-width:300px}
+footer h4{font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+.foot-links a{display:block;font-size:14.5px;color:var(--dim);padding:5px 0;transition:color .25s}
+.foot-links a:hover{color:var(--gold)}
+.foot-bar{border-top:1px solid rgba(201,162,75,.12);padding:20px 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.legalfoot{border-top:1px solid rgba(201,162,75,.12);padding:20px 0 26px;text-align:center;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--faint)}
+.legalfoot a{color:var(--gold);font-weight:700}
+.legalfoot a:hover{text-decoration:underline}
+@media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+
+<!-- ================= FOUR STEPS ================= -->
+<section class="sec band" id="steps">
+  <div class="wrap">
+    <div class="xhead" data-rv><span class="xnum">05</span><span class="xtitle">How It Works</span><span class="xnote">Self-serve, start to finish</span></div>
+    <h2 style="font-size:clamp(38px,5.4vw,72px);font-weight:900;text-transform:uppercase;line-height:1" data-rv>Four steps.<br><span style="color:var(--gold)">Count them.</span></h2>
+    <div class="steps-track">
+      <div class="steps-line"><div class="steps-fill" id="stepsFill"></div></div>
+      <div class="steps-grid">
+        <div class="step" data-rv><div class="sno">01</div><h3>Pick a door</h3><p>Four storefronts, each with one job — clips, downloads, merch, or kits. Start where your need is.</p></div>
+        <div class="step" data-rv><div class="sno">02</div><h3>See the price</h3><p>Every product shows its full price before you click. One-time prices, $7–$39 — no quote forms, no sales calls.</p></div>
+        <div class="step" data-rv><div class="sno">03</div><h3>Check out</h3><p>Payhip handles checkout for kits and downloads. Zazzle and Spreadshirt print and ship the merch. Fiverr handles studio orders.</p></div>
+        <div class="step" data-rv><div class="sno">04</div><h3>Get it instantly</h3><p>Downloads land the second you check out. Merch is printed on demand and shipped by the shop. No waiting on us.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THREE WAYS ================= -->
+<section class="sec" id="ways">
+  <div class="wrap">
+    <div class="xhead" data-rv><span class="xnum">06</span><span class="xtitle">Three Ways to Get It</span><span class="xnote">Pick the route that fits — every price up front</span></div>
+    <div class="ways-grid">
+      <div class="way" data-rv>
+        <div class="w-kicker">Route 01 — Do it yourself</div>
+        <h3>Digital Kits &amp; Downloads</h3>
+        <div class="w-price">$7–$39<small>One-time · On Payhip</small></div>
+        <ul>
+          <li><b>35+ products</b> — templates, calculators, trackers, packs</li>
+          <li>Instant file delivery at checkout</li>
+          <li><b>Zero subscriptions</b> — buy once, keep it</li>
+          <li>Start free with the Website Readiness Checklist</li>
+        </ul>
+        <a class="btn btn-line" href="https://payhip.com/AgencyUniverseStore">Shop on Payhip</a>
+      </div>
+      <div class="way hot" data-rv>
+        <div class="w-badge">Printed on demand</div>
+        <div class="w-kicker">Route 02 — Wear it</div>
+        <h3>Merch Lab Apparel</h3>
+        <div class="w-price">$16.24+<small>Tees · Zazzle + Spreadshirt</small></div>
+        <ul>
+          <li><b>Three original pieces</b> — no generic clipart</li>
+          <li>Made for HVAC, electrical, live sound &amp; Michigan</li>
+          <li>Printed when you order — <b>no inventory, no waste</b></li>
+          <li>Two shops carry the same designs</li>
+        </ul>
+        <a class="btn btn-gold" href="https://www.zazzle.com/store/theagencyuniverse">Shop the merch</a>
+      </div>
+      <div class="way" data-rv>
+        <div class="w-kicker">Route 03 — Done for you</div>
+        <h3>The Studio on Fiverr</h3>
+        <div class="w-price">Flat-rate<small>Priced on Fiverr</small></div>
+        <ul>
+          <li><b>Starter Build</b> — one-page website</li>
+          <li><b>Starter Care</b> — website care plan</li>
+          <li><b>FAQ Chatbot</b> — trained on your business FAQs</li>
+          <li>Same transparent pricing, zero back-and-forth</li>
+        </ul>
+        <a class="btn btn-line" href="https://www.fiverr.com/agencyuniverse">Order on Fiverr</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="sec band" id="faq">
+  <div class="wrap">
+    <div class="xhead" data-rv><span class="xnum">07</span><span class="xtitle">Questions</span><span class="xnote">Straight answers, no fine print voice</span></div>
+    <div class="faq-list" data-rv>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="qn">Q1</span><span class="qt">What is The Agency Universe?</span><span class="qi">+</span></button>
+        <div class="faq-a"><p class="in">A Grand Rapids digital studio running four independent storefronts under one roof: Clip Pharmacy (short-form clips), Stockpile Media (digital downloads), Merch Lab (original apparel), and Signal Labs (audio packs and self-serve kits). Pick the storefront you need, see the price before you click, and get straight to the work.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="qn">Q2</span><span class="qt">How do I get what I buy?</span><span class="qi">+</span></button>
+        <div class="faq-a"><p class="in">Downloads are delivered as files the second you check out on Payhip — no waiting on us. Merch is printed on demand and shipped by Zazzle or Spreadshirt. Studio work ordered on Fiverr is delivered through Fiverr.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="qn">Q3</span><span class="qt">Are there subscriptions or recurring charges?</span><span class="qi">+</span></button>
+        <div class="faq-a"><p class="in">No. Kits and downloads are one-time flat prices ($7–$39) with zero subscriptions. What you pay at checkout is the whole price.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="qn">Q4</span><span class="qt">What does Signal Labs sell?</span><span class="qi">+</span></button>
+        <div class="faq-a"><p class="in">Self-serve web and AI kits ($19–$39) — led by SL-KIT-001, a ready-to-launch one-page website + AI FAQ bot kit — plus original, 100% cleared audio sample packs. Instant checkout, 24/7, and no discovery calls required.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="qn">Q5</span><span class="qt">I need something custom. Can the studio build it?</span><span class="qi">+</span></button>
+        <div class="faq-a"><p class="in">Yes — through Fiverr. The studio runs three flat-rate gigs there: Starter Build (one-page website), Starter Care (website care plan), and an FAQ chatbot trained on your business. Order directly through <a href="https://www.fiverr.com/agencyuniverse">our Fiverr studio</a> — same transparent pricing, zero back-and-forth.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="qn">Q6</span><span class="qt">What is the refund policy?</span><span class="qi">+</span></button>
+        <div class="faq-a"><p class="in">The full policy lives on the <a href="refunds.html">Refunds page</a>. Anything it doesn't answer, ask us directly at <a href="mailto:collin@theagencyuniverse.com">collin@theagencyuniverse.com</a> or (616) 349-8793 — one inbox reaches every store.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT + CONTACT ================= -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="xhead" data-rv><span class="xnum">08</span><span class="xtitle">About</span><span class="xnote">Grand Rapids, Michigan</span></div>
+    <div class="about-grid">
+      <div data-rv>
+        <p class="about-p"><strong>A small operation, run like a universe.</strong> The Agency Universe is an independent studio operation based in Grand Rapids, Michigan. Each door above is its own store or service, run by a small crew under one standard: working things, honestly labeled, no half measures.</p>
+        <p class="about-p">Behind the scenes, an audio plug-in lab and an artist-services guide are in development — they will get their own doors when they are ready, not before.</p>
+      </div>
+      <div class="about-meta" data-rv>
+        <div class="p-row" style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(201,162,75,.13)"><span style="color:var(--faint)">Studio</span><b>The Agency Universe</b></div>
+        <div class="p-row" style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(201,162,75,.13)"><span style="color:var(--faint)">Based in</span><b>Grand Rapids, MI</b></div>
+        <div class="p-row" style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(201,162,75,.13)"><span style="color:var(--faint)">Storefronts</span><b>4</b></div>
+        <div class="p-row" style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(201,162,75,.13)"><span style="color:var(--faint)">Hours</span><b style="color:var(--gold)">Open 24/7 — self-serve</b></div>
+        <div class="p-row" style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(201,162,75,.13)"><span style="color:var(--faint)">Phone</span><b>(616) 349-8793</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec band" id="contact" style="padding-top:90px">
+  <div class="wrap">
+    <div class="xhead" data-rv><span class="xnum">09</span><span class="xtitle">Contact</span><span class="xnote">One inbox reaches everything</span></div>
+    <p class="eyebrow" data-rv>Questions about any door — orders, products, or just directions</p>
+    <a class="email-huge" href="mailto:collin@theagencyuniverse.com" data-rv>collin@theagencyuniverse.com</a>
+    <div class="contact-lines" data-rv>
+      <span>Call or text — <a href="tel:+16163498793"><b>(616) 349-8793</b></a></span>
+      <span>Grand Rapids, Michigan</span>
+      <span>Open <b>24/7</b> — the stores never close</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/agency-universe-logo-icon.png?v=2" alt="The Agency Universe">
+        <div class="fb-name">The Agency Universe</div>
+        <p>A Grand Rapids digital studio. Four storefronts under one roof — priced up front, delivered straight.</p>
+      </div>
+      <div>
+        <h4>Storefronts</h4>
+        <div class="foot-links">
+          <a href="https://www.youtube.com/@TheAgencyUniverse">Clip Pharmacy</a>
+          <a href="https://payhip.com/AgencyUniverseStore">Stockpile Media</a>
+          <a href="https://www.zazzle.com/store/theagencyuniverse">Merch Lab</a>
+          <a href="https://payhip.com/b/qHNBZ">Signal Labs</a>
+          <a href="https://www.fiverr.com/agencyuniverse">The Studio on Fiverr</a>
+        </div>
+      </div>
+      <div>
+        <h4>Watch &amp; Follow</h4>
+        <div class="foot-links">
+          <a href="https://www.youtube.com/@TheAgencyUniverse">YouTube</a>
+          <a href="https://www.tiktok.com/@theagencyuniverse">TikTok</a>
+          <a href="https://www.instagram.com/theagencyuniverse">Instagram</a>
+          <a href="https://www.facebook.com/theagencyuniverse/">Facebook</a>
+          <a href="https://www.pinterest.com/theagencyuniverse/">Pinterest</a>
+          <a href="https://linktr.ee/theagencyuniverse">Linktree</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="foot-links">
+          <a href="mailto:collin@theagencyuniverse.com">collin@theagencyuniverse.com</a>
+          <a href="tel:+16163498793">(616) 349-8793</a>
+          <a href="#flagships">The four storefronts</a>
+          <a href="#faq">Questions</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar"><span>The Agency Universe · Grand Rapids, MI</span><span>Open 24/7 · Self-serve</span></div>
+    <div class="legalfoot"><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="cookies.html">Cookie Policy</a> · <a href="refunds.html">Refund Policy</a></div>
+  </div>
+</footer>
+
+<script src="assets/lib/three.min.js"></script>
+<script src="assets/lib/gsap.min.js"></script>
+<script src="assets/lib/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  var params = new URLSearchParams(location.search);
+  var still = params.get('still') === '1';
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var noMotion = still || reduced;
+  if (noMotion) document.body.classList.add('no-motion');
+  if (still) document.body.classList.add('still');
+  if (still){
+    document.documentElement.style.scrollBehavior = 'auto';
+    window.addEventListener('load', function(){
+      if (location.hash){
+        var t = document.querySelector(location.hash);
+        if (t) window.scrollTo(0, t.getBoundingClientRect().top + window.scrollY - 84);
+      }
+    });
+  }
+
+  /* ---------- marquee: duplicate track for a seamless loop ---------- */
+  var mq = document.getElementById('mqTrack');
+  if (mq) mq.innerHTML += mq.innerHTML;
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q'), a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-a').style.maxHeight = '0px';
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if (!wasOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- GSAP reveals / counters / parallax ---------- */
+  var hasGsap = typeof gsap !== 'undefined';
+  if (hasGsap && typeof ScrollTrigger !== 'undefined') gsap.registerPlugin(ScrollTrigger);
+
+  function runCounter(el){
+    var target = parseFloat(el.getAttribute('data-count'));
+    if (!hasGsap || noMotion){ el.textContent = target; return; }
+    var obj = { v: 0 };
+    gsap.to(obj, { v: target, duration: 1.7, ease: 'power2.out',
+      onUpdate: function(){ el.textContent = Math.round(obj.v); },
+      scrollTrigger: { trigger: el, start: 'top 94%', once: true } });
+  }
+  document.querySelectorAll('[data-count]').forEach(runCounter);
+
+  if (hasGsap && !noMotion){
+    gsap.utils.toArray('[data-rv]').forEach(function(el, i){
+      gsap.fromTo(el, { opacity: 0, y: 44 }, { opacity: 1, y: 0, duration: 1, ease: 'power3.out',
+        delay: (i % 3) * 0.07, scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
+    });
+    gsap.fromTo('[data-hl]', { yPercent: 118 }, { yPercent: 0, duration: 1.3, ease: 'power4.out', stagger: 0.14, delay: 0.15 });
+    gsap.fromTo('.hero-one, .hero-sub, .hero-btns', { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 1, stagger: 0.12, delay: 0.55, ease: 'power3.out' });
+    var fill = document.getElementById('stepsFill');
+    if (fill && typeof ScrollTrigger !== 'undefined'){
+      gsap.fromTo(fill, { scaleX: 0 }, { scaleX: 1, ease: 'none',
+        scrollTrigger: { trigger: '.steps-track', start: 'top 85%', end: 'bottom 55%', scrub: true } });
+    }
+    if (typeof ScrollTrigger !== 'undefined'){
+      gsap.utils.toArray('[data-plx]').forEach(function(el){
+        gsap.to(el, { y: parseFloat(el.getAttribute('data-plx')) || 30, ease: 'none',
+          scrollTrigger: { trigger: el.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } });
+      });
+      gsap.to('#galaxyBg', { yPercent: 10, ease: 'none',
+        scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
+    }
+  } else {
+    document.body.classList.add('no-motion');
+  }
+
+  /* ---------- pointer tilt on panels / pieces ---------- */
+  if (!noMotion && window.matchMedia('(pointer: fine)').matches){
+    document.querySelectorAll('[data-tilt]').forEach(function(card){
+      card.style.transition = 'transform .35s cubic-bezier(.22,.9,.28,1)';
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = 'perspective(1000px) rotateY(' + (x * 5) + 'deg) rotateX(' + (-y * 5) + 'deg) translateY(-3px)';
+      });
+      card.addEventListener('pointerleave', function(){ card.style.transform = ''; });
+    });
+  }
+
+  /* ---------- hero 3D: floating flagship tiles ---------- */
+  function fallback3D(){ document.body.classList.add('no3d'); }
+  var smallScreen = window.matchMedia('(max-width: 820px)').matches;
+  if (noMotion || smallScreen || typeof THREE === 'undefined'){ fallback3D(); }
+  else {
+    try { initHero3D(); } catch(e){ fallback3D(); }
+  }
+
+  function makeTileTexture(num, name, tag){
+    var c = document.createElement('canvas'); c.width = 512; c.height = 320;
+    var x = c.getContext('2d');
+    var g = x.createLinearGradient(0, 0, 512, 320);
+    g.addColorStop(0, 'rgba(34,54,114,0.94)'); g.addColorStop(0.55, 'rgba(13,26,63,0.95)'); g.addColorStop(1, 'rgba(6,12,34,0.97)');
+    x.fillStyle = g; x.fillRect(0, 0, 512, 320);
+    var s = x.createLinearGradient(0, 0, 512, 320);
+    s.addColorStop(0, 'rgba(255,255,255,0.16)'); s.addColorStop(0.4, 'rgba(255,255,255,0.02)'); s.addColorStop(1, 'rgba(255,255,255,0)');
+    x.fillStyle = s; x.fillRect(0, 0, 512, 320);
+    x.strokeStyle = 'rgba(201,162,75,0.95)'; x.lineWidth = 3; x.strokeRect(7, 7, 498, 306);
+    x.strokeStyle = 'rgba(201,162,75,0.28)'; x.lineWidth = 1; x.strokeRect(20, 20, 472, 280);
+    x.fillStyle = '#C9A24B';
+    x.beginPath(); x.arc(452, 52, 9, 0, Math.PI * 2); x.fill();
+    x.font = '800 30px "Inter Tight", Arial, sans-serif';
+    x.fillText(num, 46, 68);
+    x.font = '600 14px "Inter Tight", Arial, sans-serif';
+    x.fillStyle = 'rgba(246,247,249,0.55)';
+    x.fillText('THE AGENCY UNIVERSE', 118, 63);
+    x.fillStyle = '#F6F7F9';
+    x.font = '900 43px "Inter Tight", Arial, sans-serif';
+    x.fillText(name, 44, 218);
+    x.fillStyle = 'rgba(201,162,75,0.95)';
+    x.fillRect(46, 240, 54, 3);
+    x.font = '600 19px "Inter Tight", Arial, sans-serif';
+    x.fillStyle = 'rgba(169,180,204,0.95)';
+    x.fillText(tag, 46, 282);
+    var tex = new THREE.CanvasTexture(c);
+    tex.anisotropy = 4;
+    return tex;
+  }
+
+  function initHero3D(){
+    var hero = document.getElementById('hero');
+    var canvas = document.getElementById('gl');
+    var renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    var scene = new THREE.Scene();
+    var camera = new THREE.PerspectiveCamera(52, 1, 0.1, 100);
+    camera.position.set(0, 0, 10);
+
+    /* starfield */
+    var N = 700, pos = new Float32Array(N * 3), i;
+    for (i = 0; i < N; i++){
+      pos[i * 3] = (Math.random() - 0.5) * 48;
+      pos[i * 3 + 1] = (Math.random() - 0.5) * 30;
+      pos[i * 3 + 2] = -Math.random() * 18 - 2;
+    }
+    var sg = new THREE.BufferGeometry();
+    sg.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    var stars = new THREE.Points(sg, new THREE.PointsMaterial({ color: 0xD8DEEC, size: 0.055, transparent: true, opacity: 0.75 }));
+    scene.add(stars);
+
+    /* tilted orbit ring */
+    var pts = [];
+    for (i = 0; i <= 140; i++){
+      var a = i / 140 * Math.PI * 2;
+      pts.push(new THREE.Vector3(Math.cos(a) * 5.9, 0, Math.sin(a) * 5.9));
+    }
+    var ring = new THREE.Line(
+      new THREE.BufferGeometry().setFromPoints(pts),
+      new THREE.LineBasicMaterial({ color: 0xC9A24B, transparent: true, opacity: 0.26 }));
+    ring.rotation.x = 1.12; ring.rotation.z = 0.18;
+    scene.add(ring);
+    var sat = new THREE.Mesh(new THREE.SphereGeometry(0.09, 12, 12), new THREE.MeshBasicMaterial({ color: 0xC9A24B }));
+    scene.add(sat);
+
+    /* floating flagship tiles */
+    var defs = [
+      { num: '01', name: 'CLIP PHARMACY',   tag: 'LICENSED SHORT-FORM CLIPS',      x: -5.9, y: 2.85, z: -0.8 },
+      { num: '02', name: 'STOCKPILE MEDIA', tag: 'TEMPLATES + DOWNLOADS · $7-$39', x: 5.9,  y: 3.05, z: -1.3 },
+      { num: '03', name: 'MERCH LAB',       tag: 'ORIGINAL APPAREL · ON DEMAND',   x: -6.6, y: -4.85, z: -1.6 },
+      { num: '04', name: 'SIGNAL LABS',     tag: 'KITS + AUDIO · ($19-$39)',       x: 6.6,  y: -4.75, z: -1.2 }
+    ];
+    var group = new THREE.Group();
+    scene.add(group);
+    var holders = [];
+    defs.forEach(function(d, idx){
+      var holder = new THREE.Group();
+      holder.position.set(d.x, d.y, d.z);
+      var tex = makeTileTexture(d.num, d.name, d.tag);
+      var tile = new THREE.Mesh(
+        new THREE.PlaneGeometry(2.45, 1.53),
+        new THREE.MeshBasicMaterial({ map: tex, transparent: true }));
+      holder.add(tile);
+      var glow = new THREE.Mesh(
+        new THREE.PlaneGeometry(2.85, 1.95),
+        new THREE.MeshBasicMaterial({ color: 0xC9A24B, transparent: true, opacity: 0.05, depthWrite: false }));
+      glow.position.z = -0.06;
+      holder.add(glow);
+      holder.userData = { bx: d.x, by: d.y, ph: idx * 1.73, sp: 0.55 + idx * 0.09 };
+      group.add(holder);
+      holders.push(holder);
+    });
+
+    /* pointer parallax */
+    var px = 0, py = 0, tx = 0, ty = 0;
+    window.addEventListener('pointermove', function(e){
+      tx = (e.clientX / window.innerWidth - 0.5) * 2;
+      ty = (e.clientY / window.innerHeight - 0.5) * 2;
+    }, { passive: true });
+
+    function resize(){
+      var w = hero.clientWidth, h = hero.clientHeight;
+      if (!w || !h) return;
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+      var visW = 2 * 10 * Math.tan(THREE.MathUtils.degToRad(26)) * camera.aspect;
+      var fit = Math.min(1, visW / 16.2);
+      group.scale.setScalar(Math.max(0.55, fit));
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    var running = true;
+    if ('IntersectionObserver' in window){
+      new IntersectionObserver(function(en){ running = en[0].isIntersecting; }, { threshold: 0.02 }).observe(hero);
+    }
+
+    var clock = new THREE.Clock();
+    (function tick(){
+      requestAnimationFrame(tick);
+      if (!running) return;
+      var t = clock.getElapsedTime();
+      px += (tx - px) * 0.045;
+      py += (ty - py) * 0.045;
+      group.position.x = px * 0.55;
+      group.position.y = -py * 0.38;
+      group.rotation.y = px * 0.10;
+      group.rotation.x = py * 0.05;
+      holders.forEach(function(hd){
+        var u = hd.userData;
+        hd.position.y = u.by + Math.sin(t * u.sp + u.ph) * 0.22;
+        hd.position.x = u.bx + Math.cos(t * u.sp * 0.7 + u.ph) * 0.12;
+        hd.lookAt(camera.position);
+        hd.rotateZ(Math.sin(t * 0.4 + u.ph) * 0.035);
+      });
+      ring.rotation.z += 0.0009;
+      var sa = t * 0.14;
+      sat.position.set(Math.cos(sa) * 5.9 * Math.cos(0.0), Math.sin(sa) * 5.9 * Math.sin(1.12) * -1, Math.sin(sa) * 5.9 * Math.cos(1.12));
+      sat.position.y += Math.cos(sa) * 5.9 * 0.0;
+      stars.rotation.y = t * 0.004;
+      renderer.render(scene, camera);
+    })();
+  }
+})();
+</script>
+</body>
+</html>
