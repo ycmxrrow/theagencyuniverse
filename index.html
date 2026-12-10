@@ -522,6 +522,73 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
   .kf-glyph{width:112px;height:112px}
   .wd-glyph{width:76px;height:76px}}
 
+/* ---------- candidate fixes: mobile menu, kit thumbs, hero product, seasonal row ---------- */
+.nav-toggle{display:none}
+@media(max-width:900px){
+  .nav-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;flex:none;
+    width:42px;height:42px;padding:11px;margin-left:auto;cursor:pointer;
+    border:1px solid rgba(190,198,225,.28);border-radius:3px;background:rgba(10,11,26,.45);box-shadow:var(--lit-edge)}
+  .nav-toggle span{display:block;height:2px;background:var(--ink)}
+  .nav-cta{margin-left:0}
+  nav ul.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+    margin-left:0;padding:8px 22px 14px;background:rgba(4,4,13,.97);
+    border-bottom:1px solid rgba(201,162,75,.28)}
+  nav ul.open li{padding:10px 0;border-top:1px solid var(--hair-soft)}
+  nav ul.open li:first-child{border-top:none}
+  nav ul.open a{font-size:12.5px}
+}
+/* hero product block: the calculator, shown right under the hero */
+.hero-product{padding:84px 0 8px;position:relative}
+.hp-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px;align-items:stretch}
+.hp-fig{border:1px solid var(--hair);border-radius:4px;overflow:hidden;background:rgba(10,11,26,.35);box-shadow:var(--lit-edge)}
+.hp-fig img{width:100%;height:230px;object-fit:cover;object-position:top center}
+.hp-fig figcaption{padding:12px 16px;font-size:12.5px;font-weight:300;color:var(--dim);line-height:1.55;border-top:1px solid var(--hair-soft)}
+.hp-side{display:flex;flex-direction:column;justify-content:center;padding:6px 0}
+.hp-side h2{margin-top:14px;font-size:clamp(24px,2.4vw,32px);font-weight:300;line-height:1.16;letter-spacing:-.01em}
+.hp-side p{margin-top:12px;font-size:14.5px;font-weight:300;color:var(--dim);line-height:1.65}
+.hp-side .btn{margin-top:20px;align-self:flex-start}
+@media(max-width:900px){.hp-grid{grid-template-columns:1fr}.hp-fig img{height:auto;max-height:300px}}
+/* kit rows with real covers */
+.kit-row{grid-template-columns:64px 118px 1fr auto auto}
+.kit-thumb{width:64px;height:64px;object-fit:cover;border-radius:3px;border:1px solid var(--hair);background:rgba(10,11,26,.4)}
+.kf-cover{width:172px;max-width:100%;border-radius:3px;border:1px solid rgba(255,220,150,.35);margin-left:auto}
+.kit-thumb-glyph{display:flex;align-items:center;justify-content:center;background:rgba(10,11,26,.45)}
+.kit-thumb-glyph svg{width:26px;height:26px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hp-grid{align-items:start}
+.hp-fig img{height:auto}
+.hp-fig img.hp-sheet{height:340px;object-position:50% 58%}
+@media(max-width:900px){.hp-fig img.hp-sheet{height:auto;max-height:none}}
+@media(max-width:560px){
+  nav{padding:0 14px;gap:12px}
+  .brand{font-size:11.5px;letter-spacing:.18em;gap:9px}
+  .brand img{width:24px;height:24px}
+  .nav-toggle{width:38px;height:38px;padding:9px}
+  .nav-cta{padding:9px 12px;font-size:11px}
+}
+@media(max-width:820px){
+  .kit-row{grid-template-columns:52px 1fr auto;grid-template-areas:"thumb sku price" "thumb main get"}
+  .kit-thumb{grid-area:thumb;width:52px;height:52px}
+  .kf-cover{margin-left:0}
+}
+/* flagship selector, relocated into the flagships section */
+.flag-picker{margin:-14px 0 8px}
+.flag-picker .hero-info{margin-top:22px}
+/* seasonal row at the foot of the kits */
+.season-row{margin-top:44px;border-top:1px solid var(--hair-soft);padding-top:30px}
+.season-tag{font-size:10.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:rgba(201,162,75,.9)}
+.season-cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.season-card{display:flex;align-items:center;gap:18px;border:1px solid var(--hair);border-radius:4px;
+  background:linear-gradient(165deg,rgba(24,26,54,.40),rgba(9,10,24,.28));box-shadow:var(--lit-edge);
+  padding:16px 18px;transition:border-color .25s}
+.season-card:hover{border-color:rgba(255,220,150,.45)}
+.season-card img,.season-thumb{width:76px;height:76px;flex:none;object-fit:cover;border-radius:3px;border:1px solid var(--hair)}
+.season-thumb{display:flex;align-items:center;justify-content:center;background:rgba(10,11,26,.45)}
+.season-thumb svg{width:34px;height:34px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.season-main{flex:1}
+.season-name{display:block;font-size:16.5px;font-weight:550}
+.season-line{display:block;font-size:13px;font-weight:300;color:var(--dim);line-height:1.5;margin-top:3px}
+@media(max-width:820px){.season-cards{grid-template-columns:1fr}}
+
 @media print{[data-rv2]{opacity:1!important;transform:none!important}.ghost-num{opacity:1!important}}
 
 @media (prefers-reduced-motion: reduce){
@@ -535,7 +602,8 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
 
 <nav>
   <a class="brand" href="https://theagencyuniverse.com/"><img src="assets/agency-universe-logo-icon.png?v=2" alt="">The Agency Universe</a>
-  <ul>
+  <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <ul id="navMenu">
     <li><a href="#flagships">Storefronts</a></li>
     <li><a href="#kits">Kits</a></li>
     <li><a href="#steps">Steps</a></li>
@@ -565,15 +633,149 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
   <div class="hero-text" id="heroText">
     <div class="hero-text-in">
       <p class="eyebrow" data-rv style="--d:.05s">Grand Rapids, MI · Four storefronts · One roof</p>
-      <h1 class="hero-h" data-rv style="--d:.16s"><span>The Agency</span><span>Universe</span></h1>
-      <p class="hero-sub" data-rv style="--d:.3s">Short-form clips, digital templates, original merch, and self-serve kits — built in Grand Rapids, priced up front.</p>
-      <div class="tag-row hero-tags" data-rv style="--d:.44s" role="group" aria-label="Choose a storefront — its details appear here in place">
+      <h1 class="hero-h" data-rv style="--d:.16s"><span>Stop quoting</span><span>jobs on napkins.</span></h1>
+      <p class="hero-sub" data-rv style="--d:.3s">The Contractor Estimate &amp; Job-Costing Calculator prices every job in minutes, so you stop leaving money on the table. Instant download, $34.</p>
+      <div class="hero-btns" data-rv style="--d:.72s">
+        <a class="btn btn-light" href="https://payhip.com/b/Xf5Rv">Get the calculator <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+        <a class="btn btn-ghost" href="#kits">Browse the kits <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">Scroll</div>
+</header>
+
+<!-- ================= HERO PRODUCT: SM-KIT-001 ================= -->
+<section class="hero-product" aria-label="The Contractor Estimate and Job-Costing Calculator">
+  <div class="wrap hp-grid">
+    <figure class="hp-fig" data-rv2>
+      <img src="assets/covers/sm-kit-001.jpg" alt="SM-KIT-001 — Contractor Job-Costing Kit cover (Excel and Google Sheets)">
+      <figcaption>The kit — one workbook for Excel &amp; Google Sheets.</figcaption>
+    </figure>
+    <figure class="hp-fig" data-rv2>
+      <img class="hp-sheet" src="assets/covers/sm-kit-001-sheet.jpg" alt="The calculator filled in on a sample job — recommended quote $4,091.79, estimated net profit $1,432.13, 35% margin">
+      <figcaption>The same job, filled in: $4,091.79 quote · $1,432.13 profit · 35% margin.</figcaption>
+    </figure>
+    <div class="hp-side" data-rv2>
+      <p class="eyebrow">SM-KIT-001 · Stockpile Media</p>
+      <h2>Priced in minutes, not on napkins.</h2>
+      <p>Materials, labor, subs, overhead, tax — the sheet totals the job, sets the quote, and shows the profit before you commit to a number.</p>
+      <a class="btn btn-light" href="https://payhip.com/b/Xf5Rv">Get the calculator — $34 <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE KITS ================= -->
+<section class="sec" id="kits">
+  <div class="wrap">
+    <div class="shead" data-rv2>
+      <p class="eyebrow">01 — The Kits</p>
+      <h2 class="stitle">The kits</h2>
+      <p class="snote">Sold on Payhip · Instant delivery · One-time prices</p>
+      <div class="rule"><i></i></div>
+    </div>
+
+    <div class="kit-feature" data-rv2>
+      <div>
+        <span class="kf-tag">Featured · Signal Labs</span>
+        <h3>SL-KIT-001 — Contractor One-Page Website + AI FAQ Bot Kit</h3>
+        <p>The ready-to-launch kit: a one-page website plus an AI FAQ bot for your business, packaged to set up yourself — no discovery calls, no waiting on a developer.</p>
+        <div class="kf-btn"><a class="btn btn-light" href="https://payhip.com/b/qHNBZ">Get the kit <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a></div>
+      </div>
+      <div class="kf-side">
+        <img class="kf-cover" src="assets/covers/sl-kit-001.jpg" alt="SL-KIT-001 — Contractor One-Page Website + AI FAQ Bot Kit cover">
+        <div class="kf-price">$39</div>
+        <div class="kf-per">One-time · Instant download<br>Website template + AI FAQ bot · Sold via Payhip</div>
+      </div>
+    </div>
+
+    <div data-rv2>
+      <div class="kit-row">
+        <img class="kit-thumb" src="assets/covers/sm-kit-001.jpg" alt="SM-KIT-001 — Contractor Estimate &amp; Job Costing Calculator cover" loading="lazy">
+        <span class="kit-sku">SM-KIT-001</span>
+        <div class="kit-main"><div class="kit-name">Contractor Estimate &amp; Job Costing Calculator</div><p class="kit-line">Price jobs with the numbers in front of you — estimates and job costing in one working sheet.</p></div>
+        <span class="kit-price">$34</span>
+        <a class="kit-get" href="https://payhip.com/b/Xf5Rv">Get it <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+      </div>
+      <div class="kit-row">
+        <img class="kit-thumb" src="assets/covers/sm-kit-002.jpg" alt="SM-KIT-002 — Zero-Based Budget &amp; Bill Tracker cover" loading="lazy">
+        <span class="kit-sku">SM-KIT-002</span>
+        <div class="kit-main"><div class="kit-name">Zero-Based Budget &amp; Bill Tracker</div><p class="kit-line">Every dollar assigned a job before the month starts — budget and bills in one tracker.</p></div>
+        <span class="kit-price">$29</span>
+        <a class="kit-get" href="https://payhip.com/b/5dCf3">Get it <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+      </div>
+      <div class="kit-row">
+        <img class="kit-thumb" src="assets/covers/sl-kit-002.jpg" alt="SL-KIT-002 — Creator Media Kit &amp; Sponsor Rate Card cover" loading="lazy">
+        <span class="kit-sku">SL-KIT-002</span>
+        <div class="kit-main"><div class="kit-name">Creator Media Kit &amp; Sponsor Rate Card</div><p class="kit-line">The Signal Labs media kit and rate card for creators pitching sponsors.</p></div>
+        <span class="kit-price">$29</span>
+        <a class="kit-get" href="https://payhip.com/b/1oVpn">Get it <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+      </div>
+      <div class="kit-row">
+        <img class="kit-thumb" src="assets/covers/sm-kit-003.jpg" alt="SM-KIT-003 — SOP &amp; Onboarding Templates cover" loading="lazy">
+        <span class="kit-sku">SM-KIT-003</span>
+        <div class="kit-main"><div class="kit-name">SOP &amp; Onboarding Templates + Tracker</div><p class="kit-line">Standard operating procedures and onboarding templates, with a tracker to run them.</p></div>
+        <span class="kit-price">$24</span>
+        <a class="kit-get" href="https://payhip.com/b/oKiTw">Get it <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+      </div>
+      <div class="kit-row">
+        <img class="kit-thumb" src="assets/covers/sm-kit-004.jpg" alt="SM-KIT-004 — Trade Field Inspection Checklists cover" loading="lazy">
+        <span class="kit-sku">SM-KIT-004</span>
+        <div class="kit-main"><div class="kit-name">Trade Field Inspection Checklists</div><p class="kit-line">21-point HVAC, electrical, and roof inspection checklists — print-ready for the truck.</p></div>
+        <span class="kit-price">$19</span>
+        <a class="kit-get" href="https://payhip.com/b/ONXCA">Get it <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+      </div>
+      <div class="kit-row">
+        <span class="kit-thumb kit-thumb-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6 L11 8 L15 4"/><path d="M9 12 L11 14 L15 10"/><path d="M9 18 L11 20 L15 16"/><path d="M17 6 H21 M17 12 H21 M17 18 H21"/></svg></span>
+        <span class="kit-sku">FREE</span>
+        <div class="kit-main"><div class="kit-name">Free Website Readiness Checklist</div><p class="kit-line">The Signal Labs pre-build checklist — everything to line up before a website build, free on Payhip.</p></div>
+        <span class="kit-price">$0</span>
+        <a class="kit-get" href="https://payhip.com/b/6wjpB">Get it free <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+      </div>
+      <div class="kit-row">
+        <span class="kit-thumb kit-thumb-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 L21 9 L12 14 L3 9 Z"/><path d="M3 14 L12 19 L21 14"/></svg></span>
+        <span class="kit-sku">THE STORE</span>
+        <div class="kit-main"><div class="kit-name">Everything else on the shelf</div><p class="kit-line">Budget planners, forms packs, invitation templates, seasonal packs and more — the full Stockpile Media store runs $7–$39.</p></div>
+        <span class="kit-price">$7–$39</span>
+        <a class="kit-get" href="https://payhip.com/AgencyUniverseStore">Browse all <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+      </div>
+    </div>
+
+    <div class="season-row" data-rv2>
+      <span class="season-tag">Seasonal — while the season lasts</span>
+      <div class="season-cards">
+        <a class="season-card" href="https://payhip.com/b/iPVFd">
+          <img src="assets/covers/santa-pack.jpg" alt="Letters from Santa Pack cover" loading="lazy">
+          <span class="season-main"><span class="season-name">Letters from Santa Pack</span><span class="season-line">Personalized letters from Santa plus a nice-list certificate — print-ready, from North Pole Post.</span></span>
+          <span class="kit-price">$9</span>
+        </a>
+        <a class="season-card" href="https://payhip.com/b/WBdLa">
+          <span class="season-thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4 H13 L20 11 L11 20 L4 13 Z"/><circle cx="8.5" cy="8.5" r="1.4"/></svg></span>
+          <span class="season-main"><span class="season-name">Holiday Gift Tags &amp; Cards</span><span class="season-line">Twelve printable gift tags and four foldable cards — print at home, cut, done.</span></span>
+          <span class="kit-price">$7</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FLAGSHIPS ================= -->
+<div id="flagships">
+  <div class="wrap" style="padding-top:110px">
+    <div class="shead" data-rv2>
+      <p class="eyebrow">02 — The Flagships</p>
+      <h2 class="stitle">Four doors. One roof.</h2>
+      <p class="snote">Four storefronts · Each one detailed below</p>
+      <div class="rule"><i></i></div>
+    </div>
+    <div class="flag-picker">
+      <div class="tag-row hero-tags" role="group" aria-label="Choose a storefront — its details appear here in place">
         <button type="button" class="tag tag-btn" data-flag="clip" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M9 6 L18 12 L9 18 Z"/></svg>Clip Pharmacy</button>
         <button type="button" class="tag tag-btn" data-flag="stockpile" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 4 L21 9 L12 14 L3 9 Z"/><path d="M3 14 L12 19 L21 14"/></svg>Stockpile Media</button>
         <button type="button" class="tag tag-btn" data-flag="merch" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 4 H13 L20 11 L11 20 L4 13 Z"/><circle cx="8.5" cy="8.5" r="1.4"/></svg>Merch Lab</button>
         <button type="button" class="tag tag-btn" data-flag="signal" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 10 V14 M9 7 V17 M13 10 V14 M17 5 V19 M21 10 V14"/></svg>Signal Labs</button>
       </div>
-      <div class="hero-info" data-rv style="--d:.58s">
+      <div class="hero-info">
         <div class="hi-panel" id="hiPanel" aria-live="polite">
           <svg class="hi-glyph" id="hiGlyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-in" id="hiGlyphIn" transform="translate(1.6,2.2)"><path d="M9 6 L18 12 L9 18 Z"/></g><g class="g-top" id="hiGlyphTop"><path d="M9 6 L18 12 L9 18 Z"/></g></svg>
           <p class="hi-head" id="hiHead">Short-Form Media</p>
@@ -584,24 +786,6 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
           </div>
         </div>
       </div>
-      <div class="hero-btns" data-rv style="--d:.72s">
-        <a class="btn btn-light" href="#flagships">Meet the storefronts <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
-        <a class="btn btn-ghost" href="#kits">Browse the kits <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
-      </div>
-    </div>
-  </div>
-
-  <div class="scroll-cue" aria-hidden="true">Scroll</div>
-</header>
-
-<!-- ================= FLAGSHIPS ================= -->
-<div id="flagships">
-  <div class="wrap" style="padding-top:110px">
-    <div class="shead" data-rv2>
-      <p class="eyebrow">01 — The Flagships</p>
-      <h2 class="stitle">Four doors. One roof.</h2>
-      <p class="snote">Four storefronts · Each one detailed below</p>
-      <div class="rule"><i></i></div>
     </div>
   </div>
 
@@ -615,6 +799,7 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
         <div class="price-line" data-rv2><span class="price">Free<small>To watch, on the channel</small></span></div>
         <div class="flag-cta" data-rv2>
           <a class="btn btn-light" href="https://www.youtube.com/@TheAgencyUniverse">Watch on YouTube <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+          <a class="btn btn-ghost" href="clip-pharmacy/">The Clip Pharmacy page</a>
         </div>
       </div>
       <div class="flag-scene" data-scene="clip">
@@ -635,10 +820,11 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
       <div class="flag-text">
         <p class="flag-eyebrow" data-rv2>Flagship 02 — Digital Downloads</p>
         <h3 class="flag-name" data-rv2><span>Stockpile</span><span>Media</span></h3>
-        <p class="flag-desc" data-rv2><strong>Instant-download templates, spreadsheets, SVGs, and printables</strong> — 35+ products for skilled trades, small business ops, personal budgets, and seasonal projects. One-time flat prices, instant file delivery, zero subscriptions.</p>
+        <p class="flag-desc" data-rv2><strong>Instant-download templates, spreadsheets, SVGs, and printables</strong> — 36 products for skilled trades, small business ops, personal budgets, and seasonal projects. One-time flat prices, instant file delivery, zero subscriptions.</p>
         <div class="price-line" data-rv2><span class="price">$7–$39<small>One-time · Instant download</small></span></div>
         <div class="flag-cta" data-rv2>
           <a class="btn btn-light" href="https://payhip.com/AgencyUniverseStore">Shop Stockpile Media <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+          <a class="btn btn-ghost" href="digital-goods/">The Stockpile Media page</a>
         </div>
       </div>
       <div class="flag-scene" data-scene="stockpile">
@@ -664,6 +850,7 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
         <div class="flag-cta" data-rv2>
           <a class="btn btn-light" href="https://www.zazzle.com/store/theagencyuniverse">Shop on Zazzle <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
           <a class="btn btn-ghost" href="https://the-agency-universe.myspreadshop.com/">Spreadshirt</a>
+          <a class="btn btn-ghost" href="merch/">The Merch Lab page</a>
         </div>
       </div>
       <div class="flag-scene" data-scene="merch">
@@ -702,10 +889,10 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
   <section class="flag flip" id="signal-labs">
     <div class="wrap flag-grid">
       <div class="flag-text">
-        <p class="flag-eyebrow" data-rv2>Flagship 04 — Audio &amp; Self-Serve Kits</p>
+        <p class="flag-eyebrow" data-rv2>Flagship 04 — Self-Serve Kits</p>
         <h3 class="flag-name" data-rv2><span>Signal</span><span>Labs</span></h3>
-        <p class="flag-desc" data-rv2><strong>Original sample packs, creator utilities, and self-serve web/AI kits.</strong> 100% cleared audio packs and ready-to-launch one-page website + AI FAQ bot kits ($19–$39). Instant checkout, 24/7 — no discovery calls required.</p>
-        <div class="price-line" data-rv2><span class="price">$19–$39<small>One-time · Instant checkout</small></span></div>
+        <p class="flag-desc" data-rv2><strong>Self-serve kits for local businesses and creators.</strong> SL-KIT-001 pairs a ready-to-launch one-page website with an AI FAQ bot you set up yourself; SL-KIT-002 is a creator media kit and interactive sponsor rate card. Kits only — no services, no retainers, no discovery calls.</p>
+        <div class="price-line" data-rv2><span class="price">$29–$39<small>One-time · Instant checkout</small></span></div>
         <div class="flag-cta" data-rv2>
           <a class="btn btn-light" href="https://payhip.com/b/qHNBZ">Get SL-KIT-001 — $39 <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
         </div>
@@ -727,77 +914,6 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
     </div>
   </section>
 </div>
-
-<!-- ================= THE KITS ================= -->
-<section class="sec" id="kits">
-  <div class="wrap">
-    <div class="shead" data-rv2>
-      <p class="eyebrow">02 — The Kits</p>
-      <h2 class="stitle">The kits</h2>
-      <p class="snote">Sold on Payhip · Instant delivery · One-time prices</p>
-      <div class="rule"><i></i></div>
-    </div>
-
-    <div class="kit-feature" data-rv2>
-      <div>
-        <span class="kf-tag">Featured · Signal Labs</span>
-        <h3>SL-KIT-001 — Contractor One-Page Website + AI FAQ Bot Kit</h3>
-        <p>The ready-to-launch kit: a one-page website plus an AI FAQ bot for your business, packaged to set up yourself — no discovery calls, no waiting on a developer.</p>
-        <div class="kf-btn"><a class="btn btn-light" href="https://payhip.com/b/qHNBZ">Get the kit <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a></div>
-      </div>
-      <div class="kf-side">
-        <svg class="kf-glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-in" transform="translate(1.6,2.2)"><path d="M5 10 V14 M9 7 V17 M13 10 V14 M17 5 V19 M21 10 V14"/></g><g class="g-top"><path d="M5 10 V14 M9 7 V17 M13 10 V14 M17 5 V19 M21 10 V14"/></g></svg>
-        <div class="kf-price">$39</div>
-        <div class="kf-per">One-time · Instant download<br>Website template + AI FAQ bot · Sold via Payhip</div>
-      </div>
-    </div>
-
-    <div data-rv2>
-      <div class="kit-row">
-        <span class="kit-sku">SM-KIT-001</span>
-        <div class="kit-main"><div class="kit-name">Contractor Estimate &amp; Job Costing Calculator</div><p class="kit-line">Price jobs with the numbers in front of you — estimates and job costing in one working sheet.</p></div>
-        <span class="kit-price">$34</span>
-        <a class="kit-get" href="https://payhip.com/b/Xf5Rv">Get it <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
-      </div>
-      <div class="kit-row">
-        <span class="kit-sku">SM-KIT-002</span>
-        <div class="kit-main"><div class="kit-name">Zero-Based Budget &amp; Bill Tracker</div><p class="kit-line">Every dollar assigned a job before the month starts — budget and bills in one tracker.</p></div>
-        <span class="kit-price">$29</span>
-        <a class="kit-get" href="https://payhip.com/b/5dCf3">Get it <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
-      </div>
-      <div class="kit-row">
-        <span class="kit-sku">SL-KIT-002</span>
-        <div class="kit-main"><div class="kit-name">Creator Media Kit &amp; Sponsor Rate Card</div><p class="kit-line">The Signal Labs media kit and rate card for creators pitching sponsors.</p></div>
-        <span class="kit-price">$29</span>
-        <a class="kit-get" href="https://payhip.com/b/1oVpn">Get it <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
-      </div>
-      <div class="kit-row">
-        <span class="kit-sku">SM-KIT-003</span>
-        <div class="kit-main"><div class="kit-name">SOP &amp; Onboarding Templates + Tracker</div><p class="kit-line">Standard operating procedures and onboarding templates, with a tracker to run them.</p></div>
-        <span class="kit-price">$24</span>
-        <a class="kit-get" href="https://payhip.com/b/oKiTw">Get it <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
-      </div>
-      <div class="kit-row">
-        <span class="kit-sku">SM-KIT-004</span>
-        <div class="kit-main"><div class="kit-name">Trade Field Inspection Checklists</div><p class="kit-line">21-point HVAC, electrical, and roof inspection checklists — print-ready for the truck.</p></div>
-        <span class="kit-price">$19</span>
-        <a class="kit-get" href="https://payhip.com/b/ONXCA">Get it <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
-      </div>
-      <div class="kit-row">
-        <span class="kit-sku">FREE</span>
-        <div class="kit-main"><div class="kit-name">Free Website Readiness Checklist</div><p class="kit-line">The Signal Labs pre-build checklist — everything to line up before a website build, free on Payhip.</p></div>
-        <span class="kit-price">$0</span>
-        <a class="kit-get" href="https://payhip.com/b/6wjpB">Get it free <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
-      </div>
-      <div class="kit-row">
-        <span class="kit-sku">THE STORE</span>
-        <div class="kit-main"><div class="kit-name">Everything else on the shelf</div><p class="kit-line">Budget planners, forms packs, invitation templates, seasonal packs and more — the full Stockpile Media store runs $7–$39.</p></div>
-        <span class="kit-price">$7–$39</span>
-        <a class="kit-get" href="https://payhip.com/AgencyUniverseStore">Browse all <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ================= FOUR STEPS ================= -->
 <section class="sec" id="steps">
@@ -828,7 +944,7 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
       <div class="steps-grid">
         <div class="step" data-rv2><span class="step-tag"><i></i>Step 01</span><h3>Pick a door</h3><p>Four storefronts, each with one job — clips, downloads, merch, or kits. Start where your need is.</p></div>
         <div class="step" data-rv2><span class="step-tag"><i></i>Step 02</span><h3>See the price</h3><p>Every product shows its full price before you click. One-time prices, $7–$39 — no quote forms, no sales calls.</p></div>
-        <div class="step" data-rv2><span class="step-tag"><i></i>Step 03</span><h3>Check out</h3><p>Payhip handles checkout for kits and downloads. Zazzle and Spreadshirt print and ship the merch. Fiverr handles studio orders.</p></div>
+        <div class="step" data-rv2><span class="step-tag"><i></i>Step 03</span><h3>Check out</h3><p>Payhip handles checkout for kits and downloads. Zazzle and Spreadshirt print and ship the merch.</p></div>
         <div class="step" data-rv2><span class="step-tag"><i></i>Step 04</span><h3>Get it instantly</h3><p>Downloads land the second you check out. Merch is printed on demand and shipped by the shop. No waiting on us.</p></div>
       </div>
     </div>
@@ -854,9 +970,9 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
           <span class="wr-top"><span class="wr-name">Merch Lab apparel</span><span class="wr-fig">from $16.24<small>Tees · Printed on demand</small></span></span>
           <span class="wr-line">Wear it — three original pieces, printed when you order.</span>
         </button>
-        <button type="button" class="way-row" role="option" data-way="fiverr" aria-selected="false">
-          <span class="wr-top"><span class="wr-name">The studio on Fiverr</span><span class="wr-fig">3 gigs<small>Priced on Fiverr</small></span></span>
-          <span class="wr-line">Done for you — flat-rate studio work, ordered direct.</span>
+        <button type="button" class="way-row" role="option" data-way="free" aria-selected="false">
+          <span class="wr-top"><span class="wr-name">Seasonal &amp; free picks</span><span class="wr-fig">from $0<small>Free checklist · Seasonal packs</small></span></span>
+          <span class="wr-line">Start free — the readiness checklist costs nothing, and the seasonal shelf starts at $7.</span>
         </button>
       </div>
 
@@ -867,7 +983,7 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
           <div class="fb-cone"></div><div class="fb-pool"></div>
           <div class="fb-cube lit" data-fbway="kits" style="--x:24%;--y:46%;--s:56px"><svg viewBox="0 0 24 24"><path d="M12 4 L21 9 L12 14 L3 9 Z"/><path d="M3 14 L12 19 L21 14"/></svg><i>Kits</i></div>
           <div class="fb-cube" data-fbway="merch" style="--x:50%;--y:40%;--s:56px"><svg viewBox="0 0 24 24"><path d="M4 4 H13 L20 11 L11 20 L4 13 Z"/><circle cx="8.5" cy="8.5" r="1.4"/></svg><i>Merch</i></div>
-          <div class="fb-cube" data-fbway="fiverr" style="--x:76%;--y:46%;--s:56px"><svg viewBox="0 0 24 24"><path d="M4 5 H20 V16 H12 L7 20 V16 H4 Z"/></svg><i>Fiverr</i></div>
+          <div class="fb-cube" data-fbway="free" style="--x:76%;--y:46%;--s:56px"><svg viewBox="0 0 24 24"><path d="M12 4 L21 9 L12 14 L3 9 Z"/><path d="M3 14 L12 19 L21 14"/></svg><i>Free</i></div>
         </div>
       </div>
 
@@ -876,7 +992,7 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
           <svg class="wd-glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-in" transform="translate(1.6,2.2)"><path d="M12 4 L21 9 L12 14 L3 9 Z"/><path d="M3 14 L12 19 L21 14"/></g><g class="g-top"><path d="M12 4 L21 9 L12 14 L3 9 Z"/><path d="M3 14 L12 19 L21 14"/></g></svg>
           <p class="wd-kicker">Route 01 — Do it yourself</p>
           <ul>
-            <li><i></i><span><b>35+ products</b> — templates, calculators, trackers, packs</span></li>
+            <li><i></i><span><b>36 products</b> — templates, calculators, trackers, packs</span></li>
             <li><i></i><span>Instant file delivery at checkout</span></li>
             <li><i></i><span><b>Zero subscriptions</b> — buy once, keep it</span></li>
             <li><i></i><span>Start free with the Website Readiness Checklist</span></li>
@@ -894,16 +1010,16 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
           </ul>
           <a class="btn btn-light btn-sm" href="https://www.zazzle.com/store/theagencyuniverse">Shop the merch <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
         </div>
-        <div class="way-detail-block" data-detail="fiverr">
-          <svg class="wd-glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-in" transform="translate(1.6,2.2)"><path d="M4 5 H20 V16 H12 L7 20 V16 H4 Z"/></g><g class="g-top"><path d="M4 5 H20 V16 H12 L7 20 V16 H4 Z"/></g></svg>
-          <p class="wd-kicker">Route 03 — Done for you</p>
+        <div class="way-detail-block" data-detail="free">
+          <svg class="wd-glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-in" transform="translate(1.6,2.2)"><path d="M12 4 L21 9 L12 14 L3 9 Z"/><path d="M3 14 L12 19 L21 14"/></g><g class="g-top"><path d="M12 4 L21 9 L12 14 L3 9 Z"/><path d="M3 14 L12 19 L21 14"/></g></svg>
+          <p class="wd-kicker">Route 03 — Start free</p>
           <ul>
-            <li><i></i><span><b>Starter Build</b> — one-page website</span></li>
-            <li><i></i><span><b>Starter Care</b> — website care plan</span></li>
-            <li><i></i><span><b>FAQ Chatbot</b> — trained on your business FAQs</span></li>
-            <li><i></i><span>Same transparent pricing, zero back-and-forth</span></li>
+            <li><i></i><span><b>Free Website Readiness Checklist</b> — twenty checks, $0</span></li>
+            <li><i></i><span><b>Letters from Santa Pack</b> — $9, print-ready</span></li>
+            <li><i></i><span><b>Holiday Gift Tags &amp; Cards</b> — $7, print at home</span></li>
+            <li><i></i><span>Same instant delivery as everything else</span></li>
           </ul>
-          <a class="btn btn-light btn-sm" href="https://www.fiverr.com/agencyuniverse">Order on Fiverr <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
+          <a class="btn btn-light btn-sm" href="https://payhip.com/b/6wjpB">Get the free checklist <svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></a>
         </div>
       </div>
     </div>
@@ -922,11 +1038,11 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
     <div class="faq-list" data-rv2>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false"><span class="qn">Q1</span><span class="qt">What is The Agency Universe?</span><span class="qi"><svg viewBox="0 0 24 24"><path d="M12 5 V19 M5 12 H19"/></svg></span></button>
-        <div class="faq-a"><p class="in">A Grand Rapids digital studio running four independent storefronts under one roof: Clip Pharmacy (short-form clips), Stockpile Media (digital downloads), Merch Lab (original apparel), and Signal Labs (audio packs and self-serve kits). Pick the storefront you need, see the price before you click, and get straight to the work.</p></div>
+        <div class="faq-a"><p class="in">A Grand Rapids digital studio running four independent storefronts under one roof: Clip Pharmacy (short-form clips), Stockpile Media (digital downloads), Merch Lab (original apparel), and Signal Labs (self-serve kits). Pick the storefront you need, see the price before you click, and get straight to the work.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false"><span class="qn">Q2</span><span class="qt">How do I get what I buy?</span><span class="qi"><svg viewBox="0 0 24 24"><path d="M12 5 V19 M5 12 H19"/></svg></span></button>
-        <div class="faq-a"><p class="in">Downloads are delivered as files the second you check out on Payhip — no waiting on us. Merch is printed on demand and shipped by Zazzle or Spreadshirt. Studio work ordered on Fiverr is delivered through Fiverr.</p></div>
+        <div class="faq-a"><p class="in">Downloads are delivered as files the second you check out on Payhip — no waiting on us. Merch is printed on demand and shipped by Zazzle or Spreadshirt.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false"><span class="qn">Q3</span><span class="qt">Are there subscriptions or recurring charges?</span><span class="qi"><svg viewBox="0 0 24 24"><path d="M12 5 V19 M5 12 H19"/></svg></span></button>
@@ -934,11 +1050,11 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false"><span class="qn">Q4</span><span class="qt">What does Signal Labs sell?</span><span class="qi"><svg viewBox="0 0 24 24"><path d="M12 5 V19 M5 12 H19"/></svg></span></button>
-        <div class="faq-a"><p class="in">Self-serve web and AI kits ($19–$39) — led by SL-KIT-001, a ready-to-launch one-page website + AI FAQ bot kit — plus original, 100% cleared audio sample packs. Instant checkout, 24/7, and no discovery calls required.</p></div>
+        <div class="faq-a"><p class="in">Self-serve kits for local businesses and creators ($29–$39) — led by SL-KIT-001, a ready-to-launch one-page website + AI FAQ bot kit you set up yourself — plus the Creator Media Kit &amp; Sponsor Rate Card and a free Website Readiness Checklist. Instant checkout, 24/7, and no discovery calls required.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false"><span class="qn">Q5</span><span class="qt">I need something custom. Can the studio build it?</span><span class="qi"><svg viewBox="0 0 24 24"><path d="M12 5 V19 M5 12 H19"/></svg></span></button>
-        <div class="faq-a"><p class="in">Yes — through Fiverr. The studio runs three flat-rate gigs there: Starter Build (one-page website), Starter Care (website care plan), and an FAQ chatbot trained on your business. Order directly through <a href="https://www.fiverr.com/agencyuniverse">our Fiverr studio</a> — same transparent pricing, zero back-and-forth.</p></div>
+        <div class="faq-a"><p class="in">Not right now — the studio is self-serve only. Everything we sell is a finished kit or download with the price on it, so most "custom" jobs are already covered: a one-page website (SL-KIT-001), a media kit (SL-KIT-002), calculators, trackers, and planners. If your need doesn't fit a kit, email <a href="mailto:collin@theagencyuniverse.com">collin@theagencyuniverse.com</a> and we'll point you at the closest one.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false"><span class="qn">Q6</span><span class="qt">What is the refund policy?</span><span class="qi"><svg viewBox="0 0 24 24"><path d="M12 5 V19 M5 12 H19"/></svg></span></button>
@@ -1004,17 +1120,17 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
           <span class="tag"><svg viewBox="0 0 24 24"><path d="M9 6 L18 12 L9 18 Z"/></svg>Clips</span>
           <span class="tag"><svg viewBox="0 0 24 24"><path d="M12 4 L21 9 L12 14 L3 9 Z"/><path d="M3 14 L12 19 L21 14"/></svg>Kits</span>
           <span class="tag"><svg viewBox="0 0 24 24"><path d="M4 4 H13 L20 11 L11 20 L4 13 Z"/><circle cx="8.5" cy="8.5" r="1.4"/></svg>Merch</span>
-          <span class="tag"><svg viewBox="0 0 24 24"><path d="M5 10 V14 M9 7 V17 M13 10 V14 M17 5 V19 M21 10 V14"/></svg>Audio</span>
+          <span class="tag"><svg viewBox="0 0 24 24"><path d="M5 10 V14 M9 7 V17 M13 10 V14 M17 5 V19 M21 10 V14"/></svg>Signal</span>
         </div>
       </div>
       <div>
         <h4>Storefronts</h4>
         <div class="foot-links">
-          <a href="https://www.youtube.com/@TheAgencyUniverse">Clip Pharmacy</a>
-          <a href="https://payhip.com/AgencyUniverseStore">Stockpile Media</a>
-          <a href="https://www.zazzle.com/store/theagencyuniverse">Merch Lab</a>
+          <a href="clip-pharmacy/">Clip Pharmacy</a>
+          <a href="digital-goods/">Stockpile Media</a>
+          <a href="merch/">Merch Lab</a>
           <a href="https://payhip.com/b/qHNBZ">Signal Labs</a>
-          <a href="https://www.fiverr.com/agencyuniverse">The Studio on Fiverr</a>
+          <a href="https://payhip.com/AgencyUniverseStore">The full store</a>
         </div>
       </div>
       <div>
@@ -1052,6 +1168,22 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
 (function(){
   'use strict';
   var STILL = document.documentElement.classList.contains('still');
+
+  /* ---------- mobile nav toggle (candidate fix) ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  if (navToggle && navMenu){
+    navToggle.addEventListener('click', function(){
+      var open = navMenu.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navMenu.addEventListener('click', function(e){
+      if (e.target.closest('a')){
+        navMenu.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
 
   /* ---------- FAQ accordion (v2 behavior) ---------- */
   document.querySelectorAll('.faq-item').forEach(function(item){
@@ -1296,9 +1428,9 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
   /* ---------- hero storefront selector: info swaps in place, never scrolls ---------- */
   var HERO_FLAGS = {
     clip:      { head:'Short-Form Media', desc:'Licensed short-form clips for TikTok, Reels, and YouTube Shorts \u2014 music, podcasts, and gaming footage cut native for the feed, tracked and licensed through Content Rewards.', price:'Free', note:'To watch, on the channel', cta:'Watch on YouTube', href:'https://www.youtube.com/@TheAgencyUniverse' },
-    stockpile: { head:'Digital Downloads', desc:'Templates, spreadsheets, SVGs, and printables \u2014 35+ products for skilled trades, small business ops, and personal budgets, delivered the second you check out.', price:'$7\u2013$39', note:'One-time \u00b7 Instant download', cta:'Shop Stockpile Media', href:'https://payhip.com/AgencyUniverseStore' },
+    stockpile: { head:'Digital Downloads', desc:'Templates, spreadsheets, SVGs, and printables \u2014 36 products for skilled trades, small business ops, and personal budgets, delivered the second you check out.', price:'$7\u2013$39', note:'One-time \u00b7 Instant download', cta:'Shop Stockpile Media', href:'https://payhip.com/AgencyUniverseStore' },
     merch:     { head:'Original Apparel', desc:'Apparel for people who actually do the work \u2014 HVAC, electrical, live sound, and Michigan \u2014 printed on demand, with zero generic clipart.', price:'$16.24+', note:'Tees \u00b7 Printed on demand', cta:'Shop on Zazzle', href:'https://www.zazzle.com/store/theagencyuniverse' },
-    signal:    { head:'Audio & Self-Serve Kits', desc:'Sample packs, creator utilities, and self-serve website + AI kits \u2014 100% cleared audio and ready-to-launch pages, no discovery calls required.', price:'$19\u2013$39', note:'One-time \u00b7 Instant checkout', cta:'Get SL-KIT-001 \u2014 $39', href:'https://payhip.com/b/qHNBZ' }
+    signal:    { head:'Self-Serve Kits', desc:'Kits for local businesses and creators \u2014 a ready-to-launch one-page website + AI FAQ bot kit, a creator media kit and rate card, and a free website readiness checklist. No services, no discovery calls.', price:'$29\u2013$39', note:'One-time \u00b7 Instant checkout', cta:'Get SL-KIT-001 \u2014 $39', href:'https://payhip.com/b/qHNBZ' }
   };
   var heroBtns = document.querySelectorAll('.tag-btn[data-flag]');
   var hiPanel = document.getElementById('hiPanel');
@@ -1475,6 +1607,18 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
   }
   if (FORCE_FALLBACK || !window.THREE) { armFallback(); return; }
 
+  /* candidate fix — lazy WebGL: reduced-motion and no-WebGL visitors keep
+     the CSS fallback and never pay for a renderer; everyone else boots the
+     scene only as its zone approaches the viewport */
+  if (STILL) { armFallback(); return; }
+  var glOK = false;
+  try {
+    var probe = document.createElement('canvas');
+    glOK = !!(window.WebGLRenderingContext && (probe.getContext('webgl') || probe.getContext('experimental-webgl')));
+  } catch(e){ glOK = false; }
+  if (!glOK) { armFallback(); return; }
+
+  function bootScene(){
   var renderer;
   try {
     renderer = new THREE.WebGLRenderer({ canvas:canvas, alpha:true, antialias:true });
@@ -2176,6 +2320,13 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
     }
   }
   frame();
+  }
+  if ('IntersectionObserver' in window){
+    var heroIO = new IntersectionObserver(function(en){
+      if (en[0].isIntersecting){ heroIO.disconnect(); bootScene(); }
+    }, { rootMargin: '600px 0px' });
+    heroIO.observe(zone);
+  } else bootScene();
 })();
 </script>
 <script>
@@ -2215,7 +2366,8 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
   }
   api.gapReport = gapReport;
 
-  if (!window.THREE || document.body.classList.contains('no-webgl')){
+  if (STILL || !window.THREE || document.body.classList.contains('no-webgl')){
+    document.body.classList.add('no-webgl');
     api.mode = 'fallback'; api.ready = true;
     api.enterScene = function(){};
     api.sceneState = function(){ return null; };
@@ -2545,27 +2697,45 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
     ways:      { cubes:[
         { id:'kits', glyph:'layers', name:'Kits', pos:[-1.28, 0.30, -0.35], S:0.64, dim:0.9 },
         { id:'merch', glyph:'tag', name:'Merch', pos:[0, -0.02, 0.15], S:0.7, dim:0.95 },
-        { id:'fiverr', glyph:'chat', name:'Fiverr', pos:[1.28, 0.30, -0.35], S:0.64, dim:0.9 }
+        { id:'free', glyph:'layers', name:'Free', pos:[1.28, 0.30, -0.35], S:0.64, dim:0.9 }
       ], litId:'kits', poolR:2.3, coneR:2.5, camZ:5.4 }
   };
-  var anyOk = false;
-  Object.keys(defs).forEach(function(key){
+  /* candidate fix — lazy WebGL: each mini scene is created only as its
+     zone approaches the viewport (or on demand via enterScene / setLit) */
+  var created = {}, failed = {};
+  function wireWays(){
+    var sel = document.querySelector('.way-row[aria-selected="true"]');
+    if (sel && api.scenes.ways) api.scenes.ways.setLit(sel.getAttribute('data-way'));
+  }
+  function ensureScene(key){
+    if (created[key] || failed[key]) return api.scenes[key] || null;
     var el = document.querySelector('[data-scene="' + key + '"]');
-    if (!el) return;
+    if (!el){ failed[key] = true; return null; }
+    created[key] = true;
     var s = null;
     try { s = createScene(el, defs[key]); } catch(e){ s = null; }
-    if (s){ api.scenes[key] = s; anyOk = true; }
-  });
-  if (!anyOk){
-    document.body.classList.add('no-webgl');
-    api.mode = 'fallback';
+    if (s){
+      api.scenes[key] = s;
+      api.mode = 'webgl';
+      if (key === 'ways') wireWays();
+    } else failed[key] = true;
+    return s;
+  }
+  window.__v4ways = { setLit:function(id){ var s = ensureScene('ways'); if (s) s.setLit(id); } };
+  if ('IntersectionObserver' in window){
+    var sceneIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        sceneIO.unobserve(en.target);
+        ensureScene(en.target.getAttribute('data-scene'));
+      });
+    }, { rootMargin: '600px 0px' });
+    Object.keys(defs).forEach(function(key){
+      var el = document.querySelector('[data-scene="' + key + '"]');
+      if (el) sceneIO.observe(el);
+    });
   } else {
-    api.mode = 'webgl';
-    if (api.scenes.ways) window.__v4ways = { setLit:function(id){ api.scenes.ways.setLit(id); } };
-    if (window.__v4selectWay){
-      var sel = document.querySelector('.way-row[aria-selected="true"]');
-      if (sel && window.__v4ways) window.__v4ways.setLit(sel.getAttribute('data-way'));
-    }
+    Object.keys(defs).forEach(ensureScene);
   }
   api.measureScene = function(key){
     var el = document.querySelector('[data-scene="' + key + '"]');
@@ -2583,7 +2753,8 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
   };
   /* v4.3: entrance bridge — script A dispatches as section text reveals */
   api.enterScene = function(key){
-    if (api.scenes[key] && api.scenes[key].startEnter) api.scenes[key].startEnter();
+    var s = ensureScene(key);
+    if (s && s.startEnter) s.startEnter();
   };
   api.sceneState = function(key){
     return (api.scenes[key] && api.scenes[key].state) ? api.scenes[key].state() : null;
@@ -2596,5 +2767,9 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppe
   api.ready = true;
 })();
 </script>
+<!-- Analytics (candidate fix): GoatCounter — privacy-friendly, sets no cookies.
+     PLACEHOLDER site code "theagencyuniverse": replace with the real code
+     after the GoatCounter account is created (Collin's signup step). -->
+<script data-goatcounter="https://theagencyuniverse.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
