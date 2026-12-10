@@ -67,7 +67,9 @@ img{display:block}
 .site-nav{display:flex;gap:30px}
 .site-nav a{font-size:.7rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);transition:color .3s ease;text-decoration:none}
 .site-nav a:hover{color:var(--white)}
-@media (max-width:640px){.site-nav a:not(:last-child){display:none}.brand span{letter-spacing:.2em}}
+@media (max-width:640px){.brand span{letter-spacing:.2em}}
+.nav-toggle{display:none}
+@media (max-width:900px){.site-nav{display:none}.site-nav.open{display:flex;position:absolute;top:100%;right:22px;flex-direction:column;gap:14px;background:rgba(7,12,22,.97);border:1px solid var(--line);padding:16px 20px}.nav-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;padding:11px;background:rgba(7,12,22,.6);border:1px solid var(--line);border-radius:3px;pointer-events:auto;cursor:pointer}.nav-toggle span{display:block;height:2px;background:var(--white)}}
 .doorpage{max-width:840px;margin:0 auto;padding:150px 22px 0}
 .kicker{font-size:.72rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0 0 22px}
 .doorpage h1{font-size:clamp(2.2rem,6.5vw,3.6rem);font-weight:800;line-height:1.05;margin:0 0 26px}
@@ -93,14 +95,15 @@ img{display:block}
         <img src="../assets/agency-universe-logo-icon.png" alt="" width="36" height="36" />
         <span>The Agency Universe</span>
       </a>
-      <nav class="site-nav" aria-label="Sections">
-        <a href="../#doors">Doors</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="siteNav" aria-label="Sections">
+        <a href="../#flagships">Doors</a>
         <a href="../#about">About</a>
         <a href="../#contact">Contact</a>
       </nav>
     </header>
     <main class="doorpage">
-      <p class="kicker">Door 05 · Clips</p>
+      <p class="kicker">Door 03 · Clips</p>
       <h1>Clip Pharmacy</h1>
       <p class="lede">Short-form clips from licensed live-music campaigns, on YouTube. Clip Pharmacy is the clip studio inside The Agency Universe — every clip comes from a licensed campaign, and the licensing is the point.</p>
       <p>The internet is full of clips nobody had the rights to post. Clip Pharmacy works the other way: artists and campaigns license their live music for short-form use, and the studio cuts the strongest moments into clips built for YouTube and social feeds. Licensed, labeled, and posted in the open.</p>
@@ -115,8 +118,13 @@ img{display:block}
           <footer class="foot">
             <img src="../assets/agency-universe-logo-icon.png" alt="The Agency Universe orbit mark" width="40" height="40" />
             <p>&copy; 2026 The Agency Universe &middot; Grand Rapids, Michigan</p>
-            <nav aria-label="Studio pages"><a href="../webfix-local/">WebFix Local</a><a href="../digital-goods/">Digital Goods</a><a href="../merch/">Merch</a></nav>
+            <nav aria-label="Studio pages"><a href="../digital-goods/">Digital Goods</a><a href="../merch/">Merch</a></nav>
           </footer>
         </div>
+    <script>
+    (function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('siteNav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){if(e.target.closest('a')){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
+    </script>
+    <!-- Analytics (candidate fix): GoatCounter, privacy-friendly, sets no cookies. PLACEHOLDER site code "theagencyuniverse" — replace after the GoatCounter account is created (Collin's signup step). -->
+    <script data-goatcounter="https://theagencyuniverse.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </body>
 </html>
